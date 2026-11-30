@@ -57,6 +57,29 @@
           "checked": "2026-11-30"
         }
       ]
+    },
+    {
+      "id": "the-sims-mobile",
+      "kind": "off",
+      "what": "The Sims Mobile",
+      "date": "2026-01-20",
+      "stops": "all",
+      "lost": "Unused in-game currency, which EA said would not be refunded.",
+      "sources": [
+        {
+          "url": "https://www.ea.com/security/news/the-sims-mobile-our-final-update",
+          "title": "EA: The Sims Mobile, our final update",
+          "quote": "The Sims Mobile will no longer be accessible to play and will be sunset",
+          "find": "From January 20, 2026",
+          "checked": "2026-11-30"
+        },
+        {
+          "url": "https://www.ea.com/en/games/the-sims/the-sims-mobile/news/final-update",
+          "title": "EA: The Sims Mobile final update FAQ",
+          "quote": "unused currency will not be refunded",
+          "checked": "2026-11-30"
+        }
+      ]
     }
   ]
 }

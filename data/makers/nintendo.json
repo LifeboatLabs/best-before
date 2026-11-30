@@ -43,6 +43,51 @@
           "checked": "2026-11-30"
         }
       ]
+    },
+    {
+      "id": "dr-mario-world",
+      "kind": "off",
+      "what": "Dr. Mario World",
+      "date": "2021-11-01",
+      "stops": "all",
+      "sources": [
+        {
+          "url": "https://www.nintendo.com/en-gb/Support/Contact/Getting-Help-with-Dr-Mario-World/Getting-Help-with-Dr-Mario-World-1595669.html",
+          "title": "Nintendo: Getting help with Dr. Mario World",
+          "quote": "The Dr. Mario World game’s service ended on November 1, 2021.",
+          "checked": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "id": "pocket-camp",
+      "kind": "off",
+      "what": "Animal Crossing: Pocket Camp",
+      "date": "2024-11-28",
+      "stops": "all",
+      "sources": [
+        {
+          "url": "https://en-americas-support.nintendo.com/app/answers/detail/a_id/66115/~/important-announcement-for-everyone-playing-the-animal-crossing:-pocket-camp-app",
+          "title": "Nintendo: Important announcement for everyone playing the Animal Crossing: Pocket Camp app",
+          "quote": "Service for the Animal Crossing: Pocket Camp smartphone app ended on November 28, 2024",
+          "checked": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "id": "pocket-camp-complete",
+      "kind": "kept",
+      "what": "Animal Crossing: Pocket Camp Complete",
+      "date": "2024-12-02",
+      "how": "Nintendo released a version for a one-off price that players can keep playing with their existing save data.",
+      "sources": [
+        {
+          "url": "https://en-americas-support.nintendo.com/app/answers/detail/a_id/66115/~/important-announcement-for-everyone-playing-the-animal-crossing:-pocket-camp-app",
+          "title": "Nintendo: Important announcement for everyone playing the Animal Crossing: Pocket Camp app",
+          "find": "continue to play with their existing save data",
+          "checked": "2026-11-30"
+        }
+      ]
     }
   ]
 }

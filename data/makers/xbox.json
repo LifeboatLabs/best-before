@@ -3,8 +3,33 @@
   "name": "Xbox",
   "makes": ["games"],
   "names": ["Xbox Game Studios", "Microsoft Studios", "Xbox Game Studios Publishing"],
-  "sites": ["xbox.com", "microsoft.com"],
+  "sites": ["xbox.com", "microsoft.com", "halowaypoint.com"],
   "events": [
+    {
+      "id": "halo-xbox-360",
+      "kind": "off",
+      "what": "Halo games on Xbox 360",
+      "for": "Halo: Reach, Halo 4, Halo 3, Halo 3: ODST, Halo: Combat Evolved Anniversary, Spartan Assault and Halo Wars on Xbox 360",
+      "date": "2022-01-13",
+      "stops": "part",
+      "lost": "Online services, such as challenges and file share.",
+      "left": "The games can still be played, and Halo: The Master Chief Collection is not affected.",
+      "sources": [
+        {
+          "url": "https://support.halowaypoint.com/hc/en-us/articles/360054131591-Xbox-360-Only-Online-Services-Were-Reduced-or-Disabled-for-Halo-360-Games-on-January-13-2022",
+          "title": "Halo Support: Online services reduced or disabled for Halo Xbox 360 games",
+          "quote": "On January 13, 2022, Xbox 360 game servers for Halo games were turned off",
+          "find": "Master Chief Collection will not be impacted",
+          "checked": "2026-11-30"
+        },
+        {
+          "url": "https://www.halowaypoint.com/news/autumn-archives",
+          "title": "Halo Waypoint: Autumn Archives",
+          "quote": "Game owners will be able to play these titles indefinitely",
+          "checked": "2026-11-30"
+        }
+      ]
+    },
     {
       "id": "xbox-360-store",
       "kind": "off",

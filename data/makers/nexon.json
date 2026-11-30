@@ -3,8 +3,23 @@
   "name": "Nexon",
   "makes": ["games"],
   "names": ["Nexon", "NEXON Games", "Nexon America"],
-  "sites": ["nexon.com"],
+  "sites": ["nexon.com", "nexon.net"],
   "events": [
+    {
+      "id": "maplestory-2-global",
+      "kind": "off",
+      "what": "MapleStory 2 (global service)",
+      "date": "2020-05-27",
+      "stops": "all",
+      "sources": [
+        {
+          "url": "https://support-maplestory2.nexon.net/hc/en-us/articles/360040415912-MapleStory-2-Service-Closure-on-May-27-2020",
+          "title": "Nexon: MapleStory 2 service closure on May 27, 2020",
+          "quote": "closing down the Global MapleStory 2 service on May 27th, 2020",
+          "checked": "2026-11-30"
+        }
+      ]
+    },
     {
       "id": "v4-global",
       "kind": "off",
