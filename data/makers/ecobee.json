@@ -1,0 +1,28 @@
+{
+  "id": "ecobee",
+  "name": "ecobee",
+  "makes": ["gadgets"],
+  "names": ["ecobee"],
+  "sites": ["ecobee.com"],
+  "events": [
+    {
+      "id": "smart-and-ems-thermostats",
+      "kind": "off",
+      "what": "Server connection for the ecobee Smart and ecobee EMS thermostats",
+      "for": "ecobee Smart Thermostat (EB-STAT-02, from 2009) and ecobee EMS (EB-EMS-02, from 2010)",
+      "date": "2024-07-31",
+      "stops": "part",
+      "lost": "Updates, control from the app and the web, weather data and third-party connections.",
+      "left": "The thermostats still run the heating and cooling.",
+      "sources": [
+        {
+          "url": "https://support.ecobee.com/s/articles/Connectivity-and-Support-for-Legacy-Products?language=en_US",
+          "title": "ecobee: End of server connectivity for the ecobee EMS and ecobee Smart Thermostat",
+          "quote": "Your thermostat will still function and control your HVAC system after July 31, 2024.",
+          "find": "connect to our servers",
+          "checked": "2026-11-30"
+        }
+      ]
+    }
+  ]
+}

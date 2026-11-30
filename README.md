@@ -11,8 +11,8 @@ the maker's own words.
 
 ## What's here now
 
-- [`data/makers/`](data/makers): one file per maker (16 so far). Each says what the maker has switched off, what it
-  kept working without its servers, and what it promises about support.
+- [`data/makers/`](data/makers): one file per maker. Each says what the maker has switched off, what it kept
+  working without its servers, and what it promises about support.
 - [`core.js`](core.js): the rules every fact follows, and the summaries the label will be built from.
 - [`tests/unit.test.js`](tests/unit.test.js): checks every fact against the rules. GitHub runs it on every change,
   and you can run it yourself with `node tests/unit.test.js` (nothing to install).

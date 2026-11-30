@@ -37,6 +37,24 @@
       ]
     },
     {
+      "id": "xdefiant",
+      "kind": "off",
+      "what": "XDefiant",
+      "date": "2025-06-03",
+      "until": true,
+      "stops": "all",
+      "refund": "Buyers of the Ultimate Founder's Pack, and anyone who bought something in the last 30 days, were refunded.",
+      "sources": [
+        {
+          "url": "https://news.ubisoft.com/en-us/article/2wPUTEuXKpVoCvINTcxvGR/xdefiant-a-message-to-our-community",
+          "title": "Ubisoft: XDefiant, a message to our community",
+          "quote": "the servers will remain active until June 3, 2025",
+          "find": "Ultimate Founder",
+          "checked": "2026-11-30"
+        }
+      ]
+    },
+    {
       "id": "the-crew-2-offline",
       "kind": "kept",
       "what": "An offline mode for The Crew 2",

@@ -1,0 +1,26 @@
+{
+  "id": "blizzard",
+  "name": "Blizzard",
+  "makes": ["games"],
+  "names": ["Blizzard Entertainment", "Blizzard"],
+  "sites": ["blizzard.com"],
+  "events": [
+    {
+      "id": "overwatch",
+      "kind": "off",
+      "what": "The original Overwatch",
+      "for": "Replaced by Overwatch 2 on 4 October 2022",
+      "date": "2022-10-03",
+      "stops": "all",
+      "sources": [
+        {
+          "url": "https://news.blizzard.com/en-us/article/23852690/overwatch-2-ready-check-prepare-for-launch",
+          "title": "Blizzard: Overwatch 2 ready check",
+          "quote": "October 2 is your last full day to play the original Overwatch!",
+          "find": "launch on October 4",
+          "checked": "2026-11-30"
+        }
+      ]
+    }
+  ]
+}

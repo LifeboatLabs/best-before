@@ -1,0 +1,46 @@
+{
+  "id": "velan-studios",
+  "name": "Velan Studios",
+  "makes": ["games"],
+  "names": ["Velan Studios"],
+  "sites": ["velanstudios.com", "knockoutcity.com"],
+  "events": [
+    {
+      "id": "knockout-city",
+      "kind": "off",
+      "what": "The live version of Knockout City",
+      "date": "2023-06-06",
+      "stops": "part",
+      "left": "A free Private Hosted Server Edition lets fans keep playing on servers they run themselves.",
+      "sources": [
+        {
+          "url": "https://www.velanstudios.com/service-updates",
+          "title": "Velan Studios: Service updates",
+          "quote": "Knockout City will be shutting down on Tuesday, June 6, 2023",
+          "checked": "2026-11-30"
+        },
+        {
+          "url": "https://knockoutcity.com/updates/patch-9-0",
+          "title": "Knockout City: Patch 9.0",
+          "find": "Private Hosted Server Edition",
+          "checked": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "id": "knockout-city-private-servers",
+      "kind": "kept",
+      "what": "A private server edition of Knockout City",
+      "date": "2023-06-06",
+      "how": "Velan released a free edition of Knockout City that fans can play on servers they host themselves.",
+      "sources": [
+        {
+          "url": "https://knockoutcity.com/updates/patch-9-0",
+          "title": "Knockout City: Patch 9.0",
+          "quote": "download the Private Hosted Server Edition of Knockout City for free",
+          "checked": "2026-11-30"
+        }
+      ]
+    }
+  ]
+}

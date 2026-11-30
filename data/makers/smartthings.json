@@ -6,6 +6,23 @@
   "sites": ["smartthings.com"],
   "events": [
     {
+      "id": "hub-2013",
+      "kind": "off",
+      "what": "SmartThings Hub (2013) and SmartThings Link for NVIDIA SHIELD",
+      "date": "2021-06-30",
+      "stops": "all",
+      "refund": "Owners still under warranty may get a full or partial refund, depending on the device's age.",
+      "sources": [
+        {
+          "url": "https://support.smartthings.com/hc/en-us/articles/360055814272-SmartThings-Hub-2013-and-SmartThings-Link-for-NVIDIA-SHIELD-FAQs",
+          "title": "SmartThings: Hub (2013) and Link for NVIDIA SHIELD FAQs",
+          "quote": "Your SmartThings Hub (2013) or SmartThings Link for NVIDIA® SHIELD™ will no longer work",
+          "find": "after June 30, 2021",
+          "checked": "2026-11-30"
+        }
+      ]
+    },
+    {
       "id": "home-assistant-integration",
       "kind": "off",
       "what": "The current SmartThings integration for Home Assistant",

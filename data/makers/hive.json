@@ -1,0 +1,32 @@
+{
+  "id": "hive",
+  "name": "Hive",
+  "makes": ["gadgets"],
+  "names": ["Hive", "Hive Home"],
+  "sites": ["hivehome.com"],
+  "lists": [
+    {
+      "url": "https://www.hivehome.com/product-news",
+      "title": "Hive: Product news (discontinued products)",
+      "find": "discontinued products",
+      "checked": "2026-11-30"
+    }
+  ],
+  "events": [
+    {
+      "id": "hive-view",
+      "kind": "off",
+      "what": "Hive View cameras",
+      "date": "2025-08-01",
+      "stops": "all",
+      "sources": [
+        {
+          "url": "https://www.hivehome.com/product-news",
+          "title": "Hive: Product news (discontinued products)",
+          "quote": "the camera will no longer function following the three-year support period ending on 01/08/2025",
+          "checked": "2026-11-30"
+        }
+      ]
+    }
+  ]
+}

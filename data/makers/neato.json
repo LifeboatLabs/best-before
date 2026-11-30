@@ -1,0 +1,47 @@
+{
+  "id": "neato",
+  "name": "Neato",
+  "makes": ["gadgets"],
+  "names": ["Neato", "Neato Robotics"],
+  "sites": ["neatorobotics.com", "vorwerk.com"],
+  "promise": {
+    "says": "Before Neato closed in 2023, it committed to five years of cloud services for its products.",
+    "years": 5,
+    "from": "last-sold",
+    "sources": [
+      {
+        "url": "https://support.neatorobotics.com/en/support/solutions/articles/204000073686-announcement-6th-oct-2025",
+        "title": "Neato: Announcement, 6 October 2025",
+        "find": "five years of cloud services",
+        "checked": "2026-11-30"
+      }
+    ]
+  },
+  "events": [
+    {
+      "id": "neato-cloud",
+      "kind": "off",
+      "what": "Neato cloud services",
+      "date": "2025-10",
+      "approx": "phased out from October 2025",
+      "stops": "part",
+      "left": "The robots still work by hand, without the app.",
+      "refund": "Vorwerk offered people in Europe who bought a Neato robot since May 2023, and used its cloud features, a free Kobold VR7 in exchange.",
+      "sources": [
+        {
+          "url": "https://support.neatorobotics.com/en/support/solutions/articles/204000073686-announcement-6th-oct-2025",
+          "title": "Neato: Announcement, 6 October 2025",
+          "quote": "We are now phasing out Neato cloud services.",
+          "checked": "2026-11-30"
+        },
+        {
+          "url": "https://support.neatorobotics.com/support/solutions/articles/204000080637-vorwerk-launches-voluntary-exchange-program-for-neato-customers-in-europe",
+          "title": "Vorwerk: Exchange programme for Neato customers in Europe",
+          "quote": "remain functional and can be used manually even without these services",
+          "find": "Kobold VR7",
+          "checked": "2026-11-30"
+        }
+      ]
+    }
+  ]
+}

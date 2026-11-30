@@ -1,0 +1,22 @@
+{
+  "id": "ring",
+  "name": "Ring",
+  "makes": ["gadgets"],
+  "names": ["Ring"],
+  "sites": ["ring.com"],
+  "promise": {
+    "says": "Security updates until at least four years from when you buy a device new from Ring or from Amazon as the seller, or until the date on Ring's list if that's later.",
+    "years": 4,
+    "from": "purchase",
+    "sources": [
+      {
+        "url": "https://ring.com/support/articles/ri2p1/Information-on-Ring-Devices-Software-Security-Updates",
+        "title": "Ring: Software security updates for Ring devices",
+        "quote": "until at least four years from when you bought it new",
+        "find": "until the date stated below if later",
+        "checked": "2026-11-30"
+      }
+    ]
+  },
+  "events": []
+}

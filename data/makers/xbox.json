@@ -1,0 +1,33 @@
+{
+  "id": "xbox",
+  "name": "Xbox",
+  "makes": ["games"],
+  "names": ["Xbox Game Studios", "Microsoft Studios", "Xbox Game Studios Publishing"],
+  "sites": ["xbox.com", "microsoft.com"],
+  "events": [
+    {
+      "id": "xbox-360-store",
+      "kind": "off",
+      "what": "The Xbox 360 Store and Xbox 360 Marketplace",
+      "date": "2024-07-29",
+      "stops": "part",
+      "lost": "Buying games and add-ons for Xbox 360, and the Movies & TV app on Xbox 360.",
+      "left": "Games and add-ons already bought still play, and online play works while each publisher keeps its servers on.",
+      "sources": [
+        {
+          "url": "https://news.xbox.com/en-us/2023/08/17/xbox-360-store-will-close-july-2024/",
+          "title": "Xbox Wire: The Xbox 360 Store will close July 2024",
+          "quote": "will not affect your ability to play Xbox 360 games … already purchased",
+          "find": "publisher still supports the online servers",
+          "checked": "2026-11-30"
+        },
+        {
+          "url": "https://support.xbox.com/en-US/help/xbox-360/store/xbox-360-marketplace-update",
+          "title": "Xbox Support: Xbox 360 Store and Marketplace FAQ",
+          "quote": "were retired on July 29, 2024",
+          "checked": "2026-11-30"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "id": "capcom",
+  "name": "Capcom",
+  "makes": ["games"],
+  "names": ["Capcom", "CAPCOM Co., Ltd."],
+  "sites": ["capcom.com", "residentevil.com"],
+  "events": [
+    {
+      "id": "resident-evil-re-verse",
+      "kind": "off",
+      "what": "Resident Evil Re:Verse",
+      "date": "2025-06-30",
+      "stops": "all",
+      "sources": [
+        {
+          "url": "https://www.residentevil.com/reverse/uk/topic/topic_250206.html",
+          "title": "Resident Evil Re:Verse: Notice of end of service",
+          "quote": "Service ends for Resident Evil Re:Verse",
+          "find": "June 30, 2025",
+          "checked": "2026-11-30"
+        }
+      ]
+    }
+  ]
+}

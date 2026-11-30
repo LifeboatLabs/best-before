@@ -1,0 +1,24 @@
+{
+  "id": "konami",
+  "name": "Konami",
+  "makes": ["games"],
+  "names": ["Konami", "Konami Digital Entertainment"],
+  "sites": ["konami.com"],
+  "events": [
+    {
+      "id": "super-bomberman-r-online",
+      "kind": "off",
+      "what": "Super Bomberman R Online",
+      "date": "2022-12-01",
+      "stops": "all",
+      "sources": [
+        {
+          "url": "https://www.konami.com/games/bomberman/online/us/en/news/",
+          "title": "Konami: Super Bomberman R Online news",
+          "quote": "This service ended on Thursday, December 1, 2022",
+          "checked": "2026-11-30"
+        }
+      ]
+    }
+  ]
+}

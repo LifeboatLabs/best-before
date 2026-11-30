@@ -20,8 +20,9 @@
   core.KINDS = ['off', 'kept'];
   // all: nothing works afterwards. part: some of it keeps working (`left` says what).
   core.STOPS = ['all', 'part'];
-  // What a promise is counted from: the day it went on sale, the day it stopped being sold, or the day you buy it.
-  core.FROM = ['launch', 'last-sold', 'purchase'];
+  // What a promise is counted from: the day it went on sale, the day it was last made, the day it stopped being
+  // sold, or the day you buy it.
+  core.FROM = ['launch', 'last-made', 'last-sold', 'purchase'];
   core.QUOTE_WORDS = 15; // quotes are there so anyone can find the fact on the page, not to copy the page
   core.FIND_WORDS = 8;
   // Laws and regulators. A fact may cite these as well as the maker's own sites.

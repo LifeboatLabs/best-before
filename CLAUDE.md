@@ -13,7 +13,7 @@ Game, Kill Switch, Keep Playing and Endgame.
   - `names`: how it appears on shop pages (Steam's publisher, Amazon's brand), compared case-insensitively.
   - `sites`: its own domains. Every source must be on one of them, or a law (`core.OFFICIAL`).
   - `lists`: the maker's own pages listing what it has switched off. `promise`: what it says about support length
-    (`years` and `from`: launch, last-sold or purchase).
+    (`years` and `from`: launch, last-made, last-sold or purchase).
   - `events`: `off` (it switched something off, or said when; `stops` all or part, `left` what keeps working,
     `until: true` when the date is the last day it works) and `kept` (it kept something working without its servers;
     `how`). Future dates are announcements: `record` calls them `soon` and `promised`.
@@ -37,20 +37,26 @@ Game, Kill Switch, Keep Playing and Endgame.
   those pages when you can and update `checked`.
 
 ## Plan (agreed 30 November 2026)
-1. Week of 30 Nov: fact format, checker, first 50 makers (16 done on day one).
+1. Week of 30 Nov: fact format, checker, first 50 makers (29 done on day one).
 2. 7 Dec: 300 games (publishers' pages, Kill Switch scans). The person starts checking labels on a review page with
    Right and Wrong buttons, about 30 a day.
 3. 14 Dec: 300 gadgets (dated promises, ones already switched off, ones that work without the maker's servers).
 4. 21 Dec: the label on Steam pages. 5. 28 Dec: Amazon UK and US, private test versions in the Chrome and Firefox stores.
 6. 4 Jan: phone page, open data file, `npx best-before`. 7. 11 Jan: testers, about 1,000 labels.
 8. 18 Jan: README, GIF, store pages, demo video (the person records it on their PC, we add captions).
-9. Launch Tuesday 26 January 2027, 2pm London: Show HN, written by the person in their own words (HN bans AI-written
-   comments), then r/StopKillingGames, r/homeassistant, r/smarthome and others, each after reading its rules.
+9. Launch Tuesday 26 January 2027. The person chose not to use Hacker News (30 Nov), so: r/StopKillingGames,
+   r/homeassistant, r/smarthome and others (each after reading its rules), X, and the gaming and gadget press.
+   Some subreddits ban AI-written posts: there the person writes the post from our notes.
 
 ## Facts that will change (re-check these)
 - SYNDUALITY Echo of Ada: Bandai Namco will announce the exact end date (now "after May 2027").
 - 2K's status page moves dates. Save Your Game holds the same games in `core.GAMES`: keep the two in step.
 - New World goes offline 31 January 2027. SmartThings' Home Assistant cutoff is 15 December 2026.
+- Neato: Vorwerk is phasing out the cloud from October 2025; no exact end date found yet.
+
+## Makers still to add (no maker's own page found yet)
+- Epic Games (Rumbleverse), Wyze (Cam v1: only forum copies of the email), Logitech (Harmony), Humane (check what
+  the Ai Pin still did offline), Samsung, Fitbit (under Google), Nexon, Sega, NetEase.
 
 ## Tests
 `node tests/unit.test.js` (no dependencies). Run before pushing.

@@ -1,0 +1,63 @@
+{
+  "id": "arlo",
+  "name": "Arlo",
+  "makes": ["gadgets"],
+  "names": ["Arlo", "Arlo Technologies"],
+  "sites": ["arlo.com"],
+  "promise": {
+    "says": "Arlo's policy is to end support for a device no earlier than four years after it was last made, and to send critical security updates for up to a year after that.",
+    "years": 4,
+    "from": "last-made",
+    "sources": [
+      {
+        "url": "https://downloads.arlo.com/images/PDFs/EOL_Policy/Arlo_End-of-Life-Policy-2022.pdf",
+        "title": "Arlo: End-of-life policy",
+        "quote": "at least four (4) years beyond the last manufacture date",
+        "checked": "2026-11-30"
+      },
+      {
+        "url": "https://downloads.arlo.com/images/PDFs/EOL_Policy/arlo-end-of-life-policy-021023.pdf",
+        "title": "Arlo: End-of-life policy (revised February 2023)",
+        "find": "up to one year after",
+        "checked": "2026-11-30"
+      }
+    ]
+  },
+  "events": [
+    {
+      "id": "first-cameras-2023",
+      "kind": "off",
+      "what": "Support for the first Arlo cameras",
+      "for": "Arlo HD (VMC3030) and Arlo Pro (VMC4030)",
+      "date": "2023-07-01",
+      "stops": "part",
+      "left": "They keep 7 days of free cloud recordings, and got critical security updates for up to a year after.",
+      "sources": [
+        {
+          "url": "https://downloads.arlo.com/images/PDFs/EOL_Policy/arlo-end-of-life-policy-021023.pdf",
+          "title": "Arlo: End-of-life policy (revised February 2023)",
+          "quote": "continue to provide S3 Bucket (“7 days of free cloud recording”) for EOL’d hardware",
+          "find": "VMC4030",
+          "checked": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "id": "early-cameras-2025",
+      "kind": "off",
+      "what": "Support for Arlo Baby and other early Arlo cameras on Arlo's list",
+      "for": "Arlo Baby (ABC1000) and the other models listed for 1 January 2025",
+      "date": "2025-01-01",
+      "stops": "part",
+      "left": "They keep 7 days of free cloud recordings, and got critical security updates for up to a year after.",
+      "sources": [
+        {
+          "url": "https://downloads.arlo.com/images/PDFs/EOL_Policy/arlo-end-of-life-policy-021023.pdf",
+          "title": "Arlo: End-of-life policy (revised February 2023)",
+          "find": "ABC1000",
+          "checked": "2026-11-30"
+        }
+      ]
+    }
+  ]
+}

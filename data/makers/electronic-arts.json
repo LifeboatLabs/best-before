@@ -1,9 +1,17 @@
 {
   "id": "electronic-arts",
   "name": "EA",
-  "makes": ["games"],
-  "names": ["Electronic Arts", "EA Sports", "EA Games"],
-  "sites": ["ea.com"],
+  "makes": [
+    "games"
+  ],
+  "names": [
+    "Electronic Arts",
+    "EA Sports",
+    "EA Games"
+  ],
+  "sites": [
+    "ea.com"
+  ],
   "lists": [
     {
       "url": "https://www.ea.com/legal/service-updates/a-h",
@@ -31,6 +39,21 @@
           "url": "https://www.ea.com/legal/service-updates/a-h",
           "title": "EA: Online services shutdown (A to H)",
           "find": "Anthem",
+          "checked": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "id": "apex-legends-mobile",
+      "kind": "off",
+      "what": "Apex Legends Mobile",
+      "date": "2023-05-01",
+      "stops": "all",
+      "sources": [
+        {
+          "url": "https://www.ea.com/ko-kr/games/apex-legends/apex-legends-mobile/news/aspire-patch-notes",
+          "title": "EA: Apex Legends Mobile Aspire patch notes",
+          "quote": "game will sunset on May 1st, 2023",
           "checked": "2026-11-30"
         }
       ]

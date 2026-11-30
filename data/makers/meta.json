@@ -1,0 +1,46 @@
+{
+  "id": "meta",
+  "name": "Meta",
+  "makes": ["gadgets"],
+  "names": ["Meta", "Meta Quest", "Oculus"],
+  "sites": ["meta.com"],
+  "events": [
+    {
+      "id": "quest-1-social",
+      "kind": "off",
+      "what": "Meta Horizon Home social features on Quest 1",
+      "date": "2023-03-05",
+      "stops": "part",
+      "left": "Developers could keep updating Quest 1 apps until 1 May 2025.",
+      "sources": [
+        {
+          "url": "https://www.meta.com/help/quest/1507132083785589/",
+          "title": "Meta: Quest release notes",
+          "quote": "will lose access to these features on March 5, 2023",
+          "checked": "2026-11-30"
+        },
+        {
+          "url": "https://developers.meta.com/horizon/blog/changes-coming-quest-1-2023-meta/",
+          "title": "Meta: Upcoming changes to Quest 1",
+          "quote": "The deadline for existing Quest 1 app updates is extended through May 1, 2025.",
+          "checked": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "id": "workrooms",
+      "kind": "off",
+      "what": "Meta Horizon Workrooms",
+      "date": "2026-02-16",
+      "stops": "all",
+      "sources": [
+        {
+          "url": "https://www.meta.com/help/quest/2464765133873078/",
+          "title": "Meta: Meta Horizon Workrooms is being discontinued",
+          "quote": "From February 16, 2026, you will no longer be able to access Workrooms",
+          "checked": "2026-11-30"
+        }
+      ]
+    }
+  ]
+}

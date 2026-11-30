@@ -1,9 +1,17 @@
 {
   "id": "amazon-games",
   "name": "Amazon Games",
-  "makes": ["games"],
-  "names": ["Amazon Games"],
-  "sites": ["newworld.com", "amazongames.com"],
+  "makes": [
+    "games"
+  ],
+  "names": [
+    "Amazon Games"
+  ],
+  "sites": [
+    "newworld.com",
+    "amazongames.com",
+    "playcrucible.com"
+  ],
   "events": [
     {
       "id": "new-world",
@@ -22,6 +30,21 @@
           "url": "https://www.newworld.com/en-us/game/faq",
           "title": "New World: FAQ",
           "quote": "New World: Aeternum cannot be played offline.",
+          "checked": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "id": "crucible",
+      "kind": "off",
+      "what": "Crucible",
+      "date": "2020-11-09",
+      "stops": "all",
+      "sources": [
+        {
+          "url": "https://www.playcrucible.com/en-us/news/articles/final-crucible-developer-update",
+          "title": "Crucible: Final developer update",
+          "quote": "Servers will stay up for custom games until noon PST on Monday, November 9, 2020.",
           "checked": "2026-11-30"
         }
       ]
