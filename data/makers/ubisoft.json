@@ -1,0 +1,67 @@
+{
+  "id": "ubisoft",
+  "name": "Ubisoft",
+  "makes": ["games"],
+  "names": ["Ubisoft", "Ubisoft Entertainment"],
+  "sites": ["ubisoft.com"],
+  "lists": [
+    {
+      "url": "https://www.ubisoft.com/en-us/help/purchases-and-rewards/article/decommissioning-of-online-services-for-older-legacy-ubisoft-games-a-m/000064576",
+      "title": "Ubisoft: online services closed for older games (A to M)",
+      "find": "Decommissioning of online services",
+      "checked": "2026-11-30"
+    },
+    {
+      "url": "https://www.ubisoft.com/en-us/help/purchases-and-rewards/article/decommissioning-of-online-services-for-older-legacy-ubisoft-games-n-to-z/000105855",
+      "title": "Ubisoft: online services closed for older games (N to Z)",
+      "quote": "the offline features of the games are unaffected and remain available to you",
+      "checked": "2026-11-30"
+    }
+  ],
+  "events": [
+    {
+      "id": "the-crew",
+      "kind": "off",
+      "what": "The Crew",
+      "date": "2024-03-31",
+      "until": true,
+      "stops": "all",
+      "sources": [
+        {
+          "url": "https://www.ubisoft.com/en-ca/game/the-crew/the-crew-2/news-updates/3u0la29yUBGBzYlwKp5QMZ/an-update-on-the-crew",
+          "title": "Ubisoft: An update on The Crew",
+          "quote": "After this date, the servers will be shut down",
+          "find": "March 31st, 2024",
+          "checked": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "id": "the-crew-2-offline",
+      "kind": "kept",
+      "what": "An offline mode for The Crew 2",
+      "date": "2025-10",
+      "how": "Ubisoft added an offline mode, so The Crew 2 can be played without an internet connection; multiplayer features still need the servers.",
+      "sources": [
+        {
+          "url": "https://www.ubisoft.com/en-ca/game/the-crew/the-crew-2/news-updates/zs6ZFyLEQvKbFskEJZolR/the-crew-2-hybrid-mode-is-now-available",
+          "title": "Ubisoft: The Crew 2 Hybrid Mode is now available",
+          "quote": "allows you to continue playing without requiring an internet connection",
+          "checked": "2026-11-30"
+        },
+        {
+          "url": "https://www.ubisoft.com/en-us/game/the-crew/the-crew-2/news-updates/7uxZ1NPu40uRsJeL4v4tj4/the-crew-2-hybrid-mode-update",
+          "title": "Ubisoft: The Crew 2 Hybrid Mode update",
+          "quote": "Last October, we rolled out Hybrid Mode in The Crew 2",
+          "checked": "2026-11-30"
+        },
+        {
+          "url": "https://www.ubisoft.com/en-gb/game/the-crew/motorfest/news-updates/44AueZeJRbz9H2BxrCJueZ/what-you-cant-miss-from-the-crew-showcase-2025",
+          "title": "Ubisoft: The Crew Showcase 2025",
+          "quote": "some features won't be available while playing offline",
+          "checked": "2026-11-30"
+        }
+      ]
+    }
+  ]
+}

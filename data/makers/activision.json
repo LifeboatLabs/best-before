@@ -1,0 +1,40 @@
+{
+  "id": "activision",
+  "name": "Activision",
+  "makes": ["games"],
+  "names": ["Activision", "Activision Publishing"],
+  "sites": ["activision.com", "callofduty.com"],
+  "events": [
+    {
+      "id": "warzone-mobile",
+      "kind": "off",
+      "what": "Call of Duty: Warzone Mobile",
+      "date": "2026-04-17",
+      "stops": "all",
+      "sources": [
+        {
+          "url": "https://support.activision.com/warzone-mobile/articles/warzone-mobile-service-changes",
+          "title": "Activision: Warzone Mobile service changes",
+          "quote": "the servers for Call of Duty: Warzone Mobile will go offline on April 17, 2026",
+          "checked": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "id": "warzone-caldera",
+      "kind": "off",
+      "what": "Call of Duty: Warzone Caldera",
+      "date": "2023-09-21",
+      "stops": "all",
+      "sources": [
+        {
+          "url": "https://support.activision.com/articles/warzone-caldera-sunset",
+          "title": "Activision: Warzone Caldera sunset FAQ",
+          "quote": "shut down as of September 21, 2023",
+          "find": "required an online connection",
+          "checked": "2026-11-30"
+        }
+      ]
+    }
+  ]
+}

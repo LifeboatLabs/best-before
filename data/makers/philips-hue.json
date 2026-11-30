@@ -1,0 +1,45 @@
+{
+  "id": "philips-hue",
+  "name": "Philips Hue",
+  "makes": ["gadgets"],
+  "names": ["Philips Hue", "Signify"],
+  "sites": ["philips-hue.com"],
+  "promise": {
+    "says": "Signify says it intends to give a Hue Bridge security updates and online services for at least three years from the day you buy it from an authorised seller.",
+    "years": 3,
+    "from": "purchase",
+    "sources": [
+      {
+        "url": "https://www.philips-hue.com/en-us/support/legal/end-of-support-policy",
+        "title": "Philips Hue: End of support policy",
+        "quote": "for a minimum total of three (3) years from the date of your purchase",
+        "checked": "2026-11-30"
+      }
+    ]
+  },
+  "events": [
+    {
+      "id": "hue-bridge-v1",
+      "kind": "off",
+      "what": "Updates and online services for the Hue Bridge v1",
+      "date": "2020-04-30",
+      "stops": "part",
+      "lost": "Updates, control away from home, cloud voice control and partner services.",
+      "left": "It still works on the home network, without the internet.",
+      "sources": [
+        {
+          "url": "https://www.philips-hue.com/en-gb/support/legal/end-of-support-policy",
+          "title": "Philips Hue (UK): End of support policy",
+          "quote": "no software updates are made available for the Philips Hue Bridge v1",
+          "checked": "2026-11-30"
+        },
+        {
+          "url": "https://www.philips-hue.com/en-us/support/release-notes/bridge",
+          "title": "Philips Hue: Hue Bridge release notes",
+          "quote": "continue to work only locally (without internet)",
+          "checked": "2026-11-30"
+        }
+      ]
+    }
+  ]
+}

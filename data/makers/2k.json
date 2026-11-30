@@ -1,0 +1,172 @@
+{
+  "id": "2k",
+  "name": "2K",
+  "makes": ["games"],
+  "names": ["2K", "2K Games", "2K Sports"],
+  "sites": ["2k.com"],
+  "lists": [
+    {
+      "url": "https://support.2k.com/hc/en-us/articles/33058906107667-2K-Online-Services-Status",
+      "title": "2K: Online services status",
+      "find": "Online Services Details",
+      "checked": "2026-11-30"
+    }
+  ],
+  "promise": {
+    "says": "For some of its yearly series, 2K says in advance how long online features should last, and warns that the dates can move.",
+    "sources": [
+      {
+        "url": "https://support.2k.com/hc/en-us/articles/33058906107667-2K-Online-Services-Status",
+        "title": "2K: Online services status",
+        "quote": "these dates may be extended or brought forward",
+        "checked": "2026-11-30"
+      }
+    ]
+  },
+  "events": [
+    {
+      "id": "nba-2k24-online",
+      "kind": "off",
+      "what": "Online features of NBA 2K24",
+      "date": "2026-01-01",
+      "stops": "part",
+      "lost": "MyCAREER, MyTEAM, earning VC, multiplayer, Online Leagues and community sharing.",
+      "left": "Play Now, MyNBA and The W still work.",
+      "sources": [
+        {
+          "url": "https://nba.2k.com/2k24/",
+          "title": "2K: NBA 2K24 is retiring",
+          "quote": "as of January 1, 2026, any features that require … 2K servers are unavailable",
+          "find": "Play Now, MyNBA, The W",
+          "checked": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "id": "nba-2k25-online",
+      "kind": "off",
+      "what": "Online features of NBA 2K25",
+      "date": "2026-12-31",
+      "until": true,
+      "stops": "part",
+      "lost": "MyCAREER, MyTEAM and every other online mode.",
+      "left": "Play Now, MyNBA, MyLEAGUE, MyGM, 2KU and MyWNBA keep working offline.",
+      "sources": [
+        {
+          "url": "https://nba.2k.com/2k25/buy/",
+          "title": "2K: Buy NBA 2K25",
+          "quote": "NBA 2K25’s online features are scheduled to be available until December 31, 2026",
+          "checked": "2026-11-30"
+        },
+        {
+          "url": "https://support.2k.com/hc/en-us/articles/33058906107667-2K-Online-Services-Status",
+          "title": "2K: Online services status",
+          "find": "NBA 2K25",
+          "checked": "2026-11-26"
+        }
+      ]
+    },
+    {
+      "id": "myteam-mobile-2k25",
+      "kind": "off",
+      "what": "MyTEAM Mobile 2K25",
+      "date": "2026-12-31",
+      "until": true,
+      "stops": "all",
+      "sources": [
+        {
+          "url": "https://support.2k.com/hc/en-us/articles/33058906107667-2K-Online-Services-Status",
+          "title": "2K: Online services status",
+          "find": "MyTEAM Mobile 2K25",
+          "checked": "2026-11-26"
+        }
+      ]
+    },
+    {
+      "id": "pga-tour-2k23-online",
+      "kind": "off",
+      "what": "Online play and online features of PGA TOUR 2K23",
+      "date": "2027-03-12",
+      "until": true,
+      "stops": "part",
+      "left": "Local Match and Training Center keep working offline.",
+      "sources": [
+        {
+          "url": "https://support.2k.com/hc/en-us/articles/33058906107667-2K-Online-Services-Status",
+          "title": "2K: Online services status",
+          "find": "PGA TOUR 2K23",
+          "checked": "2026-11-26"
+        }
+      ]
+    },
+    {
+      "id": "wwe-2k25-online",
+      "kind": "off",
+      "what": "Online play in WWE 2K25 on Steam, PlayStation and Xbox",
+      "date": "2027-03-31",
+      "until": true,
+      "stops": "part",
+      "left": "Play Now, Showcase, MyRISE, MyGM and Universe keep working offline.",
+      "sources": [
+        {
+          "url": "https://support.2k.com/hc/en-us/articles/33058906107667-2K-Online-Services-Status",
+          "title": "2K: Online services status",
+          "find": "WWE 2K25",
+          "checked": "2026-11-26"
+        }
+      ]
+    },
+    {
+      "id": "lego-2k-drive-online",
+      "kind": "off",
+      "what": "Online play and online features of LEGO 2K Drive",
+      "date": "2027-05-31",
+      "until": true,
+      "stops": "part",
+      "left": "Story mode and local split-screen keep working offline.",
+      "sources": [
+        {
+          "url": "https://support.2k.com/hc/en-us/articles/33058906107667-2K-Online-Services-Status",
+          "title": "2K: Online services status",
+          "find": "LEGO 2K Drive",
+          "checked": "2026-11-26"
+        }
+      ]
+    },
+    {
+      "id": "topspin-2k25-online",
+      "kind": "off",
+      "what": "Online play and online features of TopSpin 2K25",
+      "date": "2027-12-31",
+      "until": true,
+      "stops": "part",
+      "left": "TopSpin Academy and Exhibition keep working offline.",
+      "sources": [
+        {
+          "url": "https://support.2k.com/hc/en-us/articles/33058906107667-2K-Online-Services-Status",
+          "title": "2K: Online services status",
+          "find": "TopSpin 2K25",
+          "checked": "2026-11-26"
+        }
+      ]
+    },
+    {
+      "id": "nba-2k26-online",
+      "kind": "off",
+      "what": "Online features of NBA 2K26",
+      "date": "2027-12-31",
+      "until": true,
+      "stops": "part",
+      "lost": "MyCAREER, MyTEAM and every other online mode.",
+      "left": "Play Now, MyNBA, MyLEAGUE, MyGM, 2KU and MyWNBA keep working offline.",
+      "sources": [
+        {
+          "url": "https://support.2k.com/hc/en-us/articles/33058906107667-2K-Online-Services-Status",
+          "title": "2K: Online services status",
+          "find": "NBA 2K26",
+          "checked": "2026-11-26"
+        }
+      ]
+    }
+  ]
+}

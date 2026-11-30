@@ -1,0 +1,46 @@
+{
+  "id": "amazon",
+  "name": "Amazon",
+  "makes": ["gadgets"],
+  "names": ["Amazon", "Amazon Echo", "Echo", "Fire TV", "Kindle", "Amazon Halo"],
+  "sites": ["amazon.com", "amazon.co.uk", "aboutamazon.com"],
+  "promise": {
+    "says": "Security updates for Echo speakers and Amazon's smart home devices until at least four years after Amazon stops selling them on its website, with a date for each device on Amazon's pages.",
+    "years": 4,
+    "from": "last-sold",
+    "sources": [
+      {
+        "url": "https://www.amazon.com/gp/help/customer/display.html?nodeId=TytSn0ZobvsYAh2iRB",
+        "title": "Amazon: Echo software security updates",
+        "quote": "until at least four years after the device is last available for purchase",
+        "checked": "2026-11-30"
+      },
+      {
+        "url": "https://www.amazon.com/gp/help/customer/display.html?nodeId=Tq31Kx6CjGH0N8YMEf",
+        "title": "Amazon: Smart home software security updates",
+        "find": "at least four years",
+        "checked": "2026-11-30"
+      }
+    ]
+  },
+  "events": [
+    {
+      "id": "halo",
+      "kind": "off",
+      "what": "Amazon Halo",
+      "for": "Halo View, Halo Band and Halo Rise",
+      "date": "2023-07-31",
+      "stops": "all",
+      "refund": "Amazon fully refunded Halo purchases made in the 12 months before.",
+      "sources": [
+        {
+          "url": "https://www.aboutamazon.com/news/company-news/amazon-halo-discontinued",
+          "title": "Amazon: Our decision to wind down Amazon Halo",
+          "quote": "stop supporting Amazon Halo effective July 31, 2023",
+          "find": "fully refund",
+          "checked": "2026-11-30"
+        }
+      ]
+    }
+  ]
+}

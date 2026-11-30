@@ -1,0 +1,39 @@
+{
+  "id": "electronic-arts",
+  "name": "EA",
+  "makes": ["games"],
+  "names": ["Electronic Arts", "EA Sports", "EA Games"],
+  "sites": ["ea.com"],
+  "lists": [
+    {
+      "url": "https://www.ea.com/legal/service-updates/a-h",
+      "title": "EA: Online services shutdown (A to H)",
+      "find": "Online Services Shutdown",
+      "checked": "2026-11-30"
+    }
+  ],
+  "events": [
+    {
+      "id": "anthem",
+      "kind": "off",
+      "what": "Anthem",
+      "date": "2026-01-12",
+      "stops": "all",
+      "sources": [
+        {
+          "url": "https://www.ea.com/games/anthem/news/anthem-game-update",
+          "title": "EA: Anthem game update",
+          "quote": "sunsetting Anthem on January 12, 2026",
+          "find": "online-only title",
+          "checked": "2026-11-30"
+        },
+        {
+          "url": "https://www.ea.com/legal/service-updates/a-h",
+          "title": "EA: Online services shutdown (A to H)",
+          "find": "Anthem",
+          "checked": "2026-11-30"
+        }
+      ]
+    }
+  ]
+}

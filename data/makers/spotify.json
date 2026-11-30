@@ -1,0 +1,26 @@
+{
+  "id": "spotify",
+  "name": "Spotify",
+  "makes": ["gadgets"],
+  "names": ["Spotify"],
+  "sites": ["spotify.com"],
+  "events": [
+    {
+      "id": "car-thing",
+      "kind": "off",
+      "what": "Car Thing",
+      "date": "2024-12",
+      "stops": "all",
+      "refund": "Spotify's page explains how to ask for a refund.",
+      "sources": [
+        {
+          "url": "https://support.spotify.com/us/article/car-thing-discontinued/",
+          "title": "Spotify: Car Thing discontinued",
+          "quote": "Car Thing will no longer be operational",
+          "find": "after December 2024",
+          "checked": "2026-11-30"
+        }
+      ]
+    }
+  ]
+}

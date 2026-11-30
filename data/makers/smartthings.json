@@ -1,0 +1,26 @@
+{
+  "id": "smartthings",
+  "name": "SmartThings",
+  "makes": ["gadgets"],
+  "names": ["SmartThings", "Samsung SmartThings"],
+  "sites": ["smartthings.com"],
+  "events": [
+    {
+      "id": "home-assistant-integration",
+      "kind": "off",
+      "what": "The current SmartThings integration for Home Assistant",
+      "date": "2026-12-15",
+      "stops": "part",
+      "left": "A new integration works with SmartThings' API Developer Plan, and devices and automations carry over.",
+      "sources": [
+        {
+          "url": "https://community.smartthings.com/t/changes-to-the-smartthings-integration-for-home-assistant-what-s-happening-and-what-you-need-to-do/311942",
+          "title": "SmartThings: Changes to the SmartThings integration for Home Assistant",
+          "quote": "The new integration works with the SmartThings API Developer Plan",
+          "find": "December 15 cutoff",
+          "checked": "2026-11-30"
+        }
+      ]
+    }
+  ]
+}

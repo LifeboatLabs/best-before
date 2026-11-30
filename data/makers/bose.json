@@ -1,0 +1,41 @@
+{
+  "id": "bose",
+  "name": "Bose",
+  "makes": ["gadgets"],
+  "names": ["Bose"],
+  "sites": ["bose.com", "bose.co.uk"],
+  "events": [
+    {
+      "id": "soundtouch-cloud",
+      "kind": "off",
+      "what": "Cloud support for SoundTouch speakers",
+      "date": "2026-05-06",
+      "stops": "part",
+      "left": "The speakers keep working on the home network through an updated SoundTouch app, with Bluetooth, AirPlay, Spotify Connect and AUX.",
+      "sources": [
+        {
+          "url": "https://www.bose.com/soundtouch-end-of-life",
+          "title": "Bose: SoundTouch cloud service ended",
+          "quote": "Cloud support has now ended … to May 6, 2026.",
+          "find": "Spotify Connect",
+          "checked": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "id": "soundtouch-local-app",
+      "kind": "kept",
+      "what": "A SoundTouch app that works without the cloud",
+      "date": "2026-05-06",
+      "how": "Bose updated the SoundTouch app so the speakers can be set up and played on the home network without Bose's cloud.",
+      "sources": [
+        {
+          "url": "https://www.bose.co.uk/soundtouch-end-of-life",
+          "title": "Bose UK: SoundTouch cloud service ended",
+          "quote": "supports functions that can operate locally without the cloud",
+          "checked": "2026-11-30"
+        }
+      ]
+    }
+  ]
+}

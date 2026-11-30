@@ -1,0 +1,35 @@
+{
+  "id": "belkin",
+  "name": "Belkin",
+  "makes": ["gadgets"],
+  "names": ["Belkin", "Wemo"],
+  "sites": ["belkin.com"],
+  "events": [
+    {
+      "id": "wemo-cloud",
+      "kind": "off",
+      "what": "The Wemo app and cloud service",
+      "for": "The Wemo products on Belkin's list",
+      "date": "2026-01-31",
+      "stops": "part",
+      "lost": "The Wemo app, remote access, Amazon Alexa and Google Assistant.",
+      "left": "Devices set up in Apple Home before then may keep working on the home network.",
+      "refund": "Products still under warranty may be eligible for a refund.",
+      "sources": [
+        {
+          "url": "https://www.belkin.com/support/wemo",
+          "title": "Belkin: Wemo support ending",
+          "quote": "On January 31, 2026, cloud-dependent features … will stop working.",
+          "find": "configured with Apple HomeKit",
+          "checked": "2026-11-30"
+        },
+        {
+          "url": "https://www.belkin.com/us/p/P-WSC010/",
+          "title": "Belkin: Wemo support ending (product page)",
+          "quote": "still under warranty … you may be eligible for a refund",
+          "checked": "2026-11-30"
+        }
+      ]
+    }
+  ]
+}

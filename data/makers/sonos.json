@@ -1,0 +1,45 @@
+{
+  "id": "sonos",
+  "name": "Sonos",
+  "makes": ["gadgets"],
+  "names": ["Sonos"],
+  "sites": ["sonos.com"],
+  "promise": {
+    "says": "Software updates for at least five years after Sonos stops selling a product.",
+    "years": 5,
+    "from": "last-sold",
+    "sources": [
+      {
+        "url": "https://en.community.sonos.com/speakers-228992/end-of-software-support-clarifications-6835969",
+        "title": "Sonos: End of software support, clarifications",
+        "quote": "regular software updates for a minimum of five years after we stop selling them",
+        "checked": "2026-11-30"
+      }
+    ]
+  },
+  "events": [
+    {
+      "id": "legacy-products-2020",
+      "kind": "off",
+      "what": "Software updates for Sonos' oldest products",
+      "for": "Zone Players, Connect, Connect:Amp, the first Play:5, CR200 and Bridge",
+      "date": "2020-05",
+      "stops": "part",
+      "left": "They keep working as before, without updates or new features.",
+      "sources": [
+        {
+          "url": "https://en.community.sonos.com/product-updates/end-of-software-updates-for-legacy-products-6835470",
+          "title": "Sonos: End of software updates for legacy products",
+          "quote": "some of our oldest products will no longer receive software updates or new features",
+          "checked": "2026-11-30"
+        },
+        {
+          "url": "https://en.community.sonos.com/speakers-228992/end-of-software-support-clarifications-6835969",
+          "title": "Sonos: End of software support, clarifications",
+          "find": "continue to work as before",
+          "checked": "2026-11-30"
+        }
+      ]
+    }
+  ]
+}

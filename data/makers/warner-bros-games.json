@@ -1,0 +1,48 @@
+{
+  "id": "warner-bros-games",
+  "name": "Warner Bros. Games",
+  "makes": ["games"],
+  "names": ["Warner Bros. Games", "Warner Bros. Interactive Entertainment", "WB Games"],
+  "sites": ["wbgames.com", "suicidesquadgame.com", "multiversus.com"],
+  "events": [
+    {
+      "id": "multiversus-online",
+      "kind": "off",
+      "what": "Online play and downloads of MultiVersus",
+      "date": "2025-05-30",
+      "stops": "part",
+      "left": "It can still be played offline, alone against the computer or with up to three players, with everything players earned or bought.",
+      "sources": [
+        {
+          "url": "https://wbgamessupport.wbgames.com/hc/en-us/articles/41493370420755-MultiVersus-Season-5-FAQ",
+          "title": "WB Games: MultiVersus Season 5 FAQ",
+          "quote": "no longer be available to play online or download",
+          "find": "local gameplay mode",
+          "checked": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "id": "suicide-squad-offline",
+      "kind": "kept",
+      "what": "An offline mode for Suicide Squad: Kill the Justice League",
+      "date": "2024-12-10",
+      "how": "WB Games added an offline mode with the story and the seasonal missions; online co-op still needs the servers.",
+      "sources": [
+        {
+          "url": "https://dcgamessupport.wbgames.com/hc/en-us/articles/36119520746515-Suicide-Squad-Kill-the-Justice-League-Offline-Mode-FAQ",
+          "title": "WB Games: Suicide Squad offline mode FAQ",
+          "quote": "experience Suicide Squad: Kill the Justice League without an internet connection",
+          "find": "online co-op mode",
+          "checked": "2026-11-30"
+        },
+        {
+          "url": "https://www.suicidesquadgame.com/en-us/community/season-4-deep-dive",
+          "title": "Suicide Squad: Season 4 deep dive",
+          "quote": "available as part of the Season 4 Episode 7 release on December 10",
+          "checked": "2026-11-30"
+        }
+      ]
+    }
+  ]
+}

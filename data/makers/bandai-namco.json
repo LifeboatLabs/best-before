@@ -1,0 +1,48 @@
+{
+  "id": "bandai-namco",
+  "name": "Bandai Namco",
+  "makes": ["games"],
+  "names": ["Bandai Namco Entertainment", "Bandai Namco"],
+  "sites": ["bandainamcoent.com", "bandainamcoent.eu"],
+  "events": [
+    {
+      "id": "synduality-online",
+      "kind": "off",
+      "what": "The online service of SYNDUALITY Echo of Ada",
+      "date": "2027-05",
+      "approx": "after May 2027",
+      "stops": "part",
+      "left": "An offline version is coming, free for people who already own the game.",
+      "sources": [
+        {
+          "url": "https://www.bandainamcoent.com/news/synduality-echo-of-ada-end-of-online-services-and-offline-version-confirmed",
+          "title": "Bandai Namco: SYNDUALITY end of online services",
+          "quote": "We will end the \"SYNDUALITY Echo of Ada\" online service after May 2027.",
+          "checked": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "id": "synduality-offline",
+      "kind": "kept",
+      "what": "An offline version of SYNDUALITY Echo of Ada",
+      "date": "2027-05",
+      "approx": "after May 2027",
+      "how": "Bandai Namco is making an offline version that owners can update to for free, and some saved data can move across.",
+      "sources": [
+        {
+          "url": "https://www.bandainamcoent.com/news/synduality-echo-of-ada-faq-transitioning-to-the-offline-exclusive-game",
+          "title": "Bandai Namco: SYNDUALITY offline version FAQ",
+          "quote": "can update it to the offline version for free",
+          "checked": "2026-11-30"
+        },
+        {
+          "url": "https://www.bandainamcoent.com/news/synduality-echo-of-ada-end-of-online-services-and-offline-version-confirmed",
+          "title": "Bandai Namco: SYNDUALITY end of online services",
+          "find": "saved data",
+          "checked": "2026-11-30"
+        }
+      ]
+    }
+  ]
+}

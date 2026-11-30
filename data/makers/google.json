@@ -1,0 +1,84 @@
+{
+  "id": "google",
+  "name": "Google",
+  "makes": ["gadgets"],
+  "names": ["Google", "Google Nest", "Nest", "Stadia"],
+  "sites": ["google.com", "blog.google"],
+  "promise": {
+    "says": "Security updates for Google Nest devices for at least five years from when Google starts selling them on its US store.",
+    "years": 5,
+    "from": "launch",
+    "sources": [
+      {
+        "url": "https://support.google.com/product-documentation/answer/10231940?hl=en",
+        "title": "Google: Security updates for Google's connected home devices",
+        "quote": "automatic security updates for at least 5 years from the date we start selling them",
+        "checked": "2026-11-30"
+      }
+    ]
+  },
+  "events": [
+    {
+      "id": "nest-learning-thermostat-1-2",
+      "kind": "off",
+      "what": "App and online features of the Nest Learning Thermostat (1st and 2nd gen)",
+      "date": "2025-10-25",
+      "stops": "part",
+      "lost": "The Nest and Home apps, remote control, notifications, third-party assistants and Home/Away Assist.",
+      "left": "The thermostat can still be controlled on the device itself, and its schedules keep running.",
+      "sources": [
+        {
+          "url": "https://support.google.com/googlehome/answer/16233096?hl=en",
+          "title": "Google: End of support for Nest Learning Thermostats (1st and 2nd gen)",
+          "quote": "no longer connect to or work in the Google Nest app or Google Home app",
+          "find": "October 25, 2025",
+          "checked": "2026-11-30"
+        },
+        {
+          "url": "https://support.google.com/googlenest/answer/16233096",
+          "title": "Google: Upcoming end of support for Nest Learning Thermostats",
+          "find": "control your thermostat directly",
+          "checked": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "id": "stadia",
+      "kind": "off",
+      "what": "Stadia",
+      "date": "2023-01-18",
+      "stops": "all",
+      "refund": "Google refunded Stadia hardware bought from the Google Store, and games and add-ons bought in the Stadia store.",
+      "sources": [
+        {
+          "url": "https://support.google.com/stadia/answer/9578631?hl=en",
+          "title": "Google: Changes to Stadia availability",
+          "quote": "the Stadia servers will be turned off on January 18, 2023",
+          "checked": "2026-11-30"
+        },
+        {
+          "url": "https://blog.google/products-and-platforms/products/stadia/message-on-stadia-streaming-strategy/",
+          "title": "Google: A message about Stadia and our long term streaming strategy",
+          "quote": "refunding all Stadia hardware purchases made through the Google Store",
+          "checked": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "id": "stadia-controller-bluetooth",
+      "kind": "kept",
+      "what": "Bluetooth mode for the Stadia Controller",
+      "date": "2023-01-18",
+      "how": "Google released an update so the Stadia Controller works with other devices over Bluetooth; it could be installed until 31 December 2024.",
+      "sources": [
+        {
+          "url": "https://support.google.com/stadia/answer/13067284?hl=en",
+          "title": "Google: Connect your Stadia Controller to a device",
+          "quote": "Following Stadia's shutdown on January 18, 2023, Bluetooth mode is required for wireless play.",
+          "find": "December 31, 2024",
+          "checked": "2026-11-30"
+        }
+      ]
+    }
+  ]
+}

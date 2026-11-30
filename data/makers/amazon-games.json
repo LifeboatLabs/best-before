@@ -1,0 +1,30 @@
+{
+  "id": "amazon-games",
+  "name": "Amazon Games",
+  "makes": ["games"],
+  "names": ["Amazon Games"],
+  "sites": ["newworld.com", "amazongames.com"],
+  "events": [
+    {
+      "id": "new-world",
+      "kind": "off",
+      "what": "New World: Aeternum",
+      "date": "2027-01-31",
+      "stops": "all",
+      "sources": [
+        {
+          "url": "https://www.newworld.com/en-us/news/articles/the-future-of-new-world-aeternum-what-to-expect",
+          "title": "New World: The future of New World",
+          "quote": "January 31, 2027, when the game’s servers are permanently taken offline",
+          "checked": "2026-11-30"
+        },
+        {
+          "url": "https://www.newworld.com/en-us/game/faq",
+          "title": "New World: FAQ",
+          "quote": "New World: Aeternum cannot be played offline.",
+          "checked": "2026-11-30"
+        }
+      ]
+    }
+  ]
+}
