@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Check the facts</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:wght@400;600;700&family=Doto:wght@800;900&display=swap">
+<style>
+/* VOICE: a calm daily chore for one person. Plain words, one fact at a time, nothing to learn.
+   IDEA: a shop's label printer and an inspector's rubber stamp: each fact is printed as a sticker, checked against
+   the maker's own page, and stamped.
+   PICTURE: the sticker, large on kraft card: a dot-matrix date, the fact in plain words, a lot code, the stamp.
+   COLOUR and TYPE: kraft card, white sticker, black ink; stamp inks blue for Right and red for Wrong; the yellow of a
+   reduced sticker for today's count. Atkinson Hyperlegible Next to read, Doto for what the printer prints.
+   LAYOUT: title and counts on top; sticker left, the maker's pages and the buttons right; stacked under 900px. */
+:root{color-scheme:light dark;
+--bg:light-dark(#c99b64,#241b13);--ink:light-dark(#1d1610,#f2e8d9);--soft:light-dark(#3b2c1f,#cdbca5);
+--panel:light-dark(#f6ead8,#30261c);--line:light-dark(#d9c3a3,#4b3c2c);
+--right:light-dark(#2347c5,#5b7cf5);--wrong:light-dark(#c42d24,#ec5549);
+--paper:light-dark(#fffdf8,#ebe3d3);--yellow:#ffd21f}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 'Atkinson Hyperlegible Next',system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(20px,3.5vw,44px) max(5vw,16px)}
+.wrap{max-width:1180px;margin:0 auto}
+header.band{padding-bottom:6px}
+h1{font-size:clamp(32px,4.6vw,46px);line-height:1.05;margin:0 0 8px;text-wrap:balance}
+.how{margin:0;max-width:60ch;color:var(--soft)}
+.counts{display:flex;flex-wrap:wrap;align-items:center;gap:10px 18px;margin-top:16px}
+.today{background:var(--yellow);color:#1d1610;font-weight:700;padding:5px 14px;border-radius:4px;transform:rotate(-2deg);box-shadow:0 2px 0 rgba(60,30,0,.25)}
+.all{color:var(--soft)}
+.desk{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(18px,3vw,40px);align-items:start}
+@media(max-width:900px){.desk{grid-template-columns:minmax(0,1fr)}}
+
+.sticker{position:relative;background:var(--paper);color:#1d1610;border-radius:16px;padding:24px 26px 18px;outline:1.5px solid #e2d3bd;outline-offset:-9px;box-shadow:0 14px 26px -14px rgba(50,25,0,.6),0 2px 4px rgba(50,25,0,.25)}
+.top{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 12px;font-size:15px;color:#5b4a38;margin:0}
+.top b{color:#1d1610;font-size:17px}
+.caption{font:800 16px/1.1 Doto,ui-monospace,monospace;margin:18px 0 2px;text-transform:uppercase}
+.print{font:900 clamp(36px,5.4vw,52px)/1 Doto,ui-monospace,monospace;margin:0 0 16px;overflow-wrap:anywhere}
+.lines{margin:0;display:grid;gap:10px;border-top:2px dashed #d3c2aa;padding-top:16px}
+.lines div{display:grid;grid-template-columns:6.6em minmax(0,1fr);gap:12px}
+.lines dt{font-weight:700;font-size:15px;color:#5b4a38;padding-top:2px}
+.lines dd{margin:0}
+.lot{display:flex;justify-content:space-between;gap:12px;margin:18px 0 0;font:800 13px/1 Doto,ui-monospace,monospace;color:#7b6a56}
+@media(max-width:480px){.lines div{grid-template-columns:minmax(0,1fr);gap:0}.sticker{padding:20px 20px 16px}}
+@media(min-width:901px){.sticker{position:sticky;top:16px}}
+.stamp{position:absolute;top:62px;right:18px;transform:rotate(-9deg);border:5px double currentColor;border-radius:10px;padding:7px 16px 6px;font:700 clamp(30px,3.6vw,40px)/1 'Atkinson Hyperlegible Next',sans-serif;text-transform:uppercase;opacity:.86;mix-blend-mode:multiply;filter:url(#ink);pointer-events:none}
+.stamp.right{color:#2347c5}.stamp.wrong{color:#c42d24}.stamp.unsure{color:#5f5245}
+@media(prefers-reduced-motion:no-preference){.stamp.land{animation:land .24s cubic-bezier(.2,.9,.3,1.25)}}
+@keyframes land{from{opacity:0;transform:rotate(-9deg) scale(1.7)}to{opacity:.86;transform:rotate(-9deg) scale(1)}}
+.defs{position:absolute;width:0;height:0}
+
+.check{background:var(--panel);border-radius:16px;padding:20px 22px 22px}
+.check h2{font-size:22px;line-height:1.2;margin:0 0 4px}
+.tip{margin:0 0 8px;color:var(--soft);font-size:15px}
+.src{border-top:1px solid var(--line);padding:14px 0 4px}
+.src h3{font-size:17px;line-height:1.3;margin:0 0 10px}
+.look{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 12px;align-items:start;margin:12px 0}
+.look p{margin:0}
+.look small{display:block;font-size:14px;color:var(--soft)}
+mark{background:var(--yellow);color:#1d1610;padding:1px 4px;border-radius:3px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+@media(max-width:480px){.look{grid-template-columns:minmax(0,1fr)}.look button{justify-self:start}}
+
+button,.btn{font:inherit;font-weight:700;min-height:46px;padding:9px 16px;border-radius:10px;border:2px solid var(--ink);background:transparent;color:var(--ink);cursor:pointer;display:inline-flex;align-items:center;justify-content:center;text-decoration:none;text-align:center}
+.btn.open{background:var(--ink);color:var(--panel)}
+button:focus-visible,.btn:focus-visible,textarea:focus-visible{outline:3px solid var(--right);outline-offset:2px}
+.answer{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:16px}
+.answer button{min-height:60px;font-size:19px}
+.answer .r{background:var(--right);border-color:var(--right);color:#fff}
+.answer .w{background:var(--wrong);border-color:var(--wrong);color:#fff}
+.meaning{font-size:15px;color:var(--soft);margin:10px 0 0}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:10px}
+.plain{border-color:transparent;text-decoration:underline;padding-inline:6px;font-weight:600}
+form{margin-top:14px}
+label{display:block;font-weight:700;margin-bottom:6px}
+textarea{width:100%;font:inherit;font-size:17px;padding:10px 12px;border-radius:10px;border:2px solid var(--line);background:var(--paper);color:#1d1610}
+.saved{margin:12px 0 0;font-weight:600}
+@media(max-width:600px){.answer{position:sticky;bottom:0;z-index:2;background:var(--panel);margin-inline:-6px;padding:10px 6px calc(10px + env(safe-area-inset-bottom));box-shadow:0 -12px 14px -12px rgba(40,20,0,.45)}.answer button{font-size:17px;padding-inline:6px}}
+
+footer h2{font-size:22px;line-height:1.2;margin:0}
+.done{list-style:none;margin:10px 0 0;padding:0;display:grid;gap:6px;max-width:760px}
+.done button{width:100%;justify-content:space-between;gap:12px;border-color:transparent;background:var(--panel);font-weight:400;text-align:left}
+.done b{flex:none}.done .right{color:var(--right)}.done .wrong{color:var(--wrong)}.done .unsure{color:var(--soft)}
+.store{margin:18px 0 0;max-width:62ch;color:var(--soft)}
+#copyBox{margin-top:10px}
+[hidden]{display:none!important}
+</style>
+</head>
+<body>
+<svg class="defs" aria-hidden="true" focusable="false"><filter id="ink"><feTurbulence type="fractalNoise" baseFrequency="1.1" numOctaves="2" seed="7"/><feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -2.2 2.05"/><feComposite in="SourceGraphic" operator="in"/></filter></svg>
+
+<header class="band"><div class="wrap">
+<h1>Check the facts</h1>
+<p class="how">One fact at a time: open the maker's page, find the words, and say if the card matches. About 30 a day is plenty.</p>
+<div class="counts"><span class="today" id="todayN">Today: 0 of 30</span><span class="all" id="allN">Loading the facts…</span></div>
+</div></header>
+
+<main class="band"><div class="wrap desk">
+<article class="sticker" id="sticker" aria-live="polite">
+<p class="top"><b id="maker">Best Before</b><span id="makes"></span></p>
+<p class="caption" id="caption">Loading</p>
+<p class="print" id="print">…</p>
+<dl class="lines" id="lines"></dl>
+<p class="lot"><span id="lot"></span><span id="left"></span></p>
+<div class="stamp" id="stamp" aria-hidden="true" hidden></div>
+</article>
+
+<section class="check" aria-labelledby="checkTitle">
+<h2 id="checkTitle">Check it on the maker's page</h2>
+<p class="tip">Press Copy words, then on the maker's page press Ctrl+F and paste. On an iPhone, tap Share, then Find on Page.</p>
+<div id="sources"></div>
+<div class="answer" id="answer">
+<button class="r" id="bRight" type="button">Right</button>
+<button class="w" id="bWrong" type="button">Wrong</button>
+<button id="bUnsure" type="button">Can't tell</button>
+</div>
+<p class="meaning" id="meaning"><b>Right:</b> the page says the same thing. <b>Wrong:</b> something doesn't match, like a date or a word. <b>Can't tell:</b> the page is gone or changed, or the words aren't there.</p>
+<form id="noteForm" hidden>
+<label for="note" id="noteLabel">What doesn't match?</label>
+<textarea id="note" rows="3"></textarea>
+<div class="row"><button type="submit" class="btn open" id="saveNote">Save</button><button type="button" class="plain" id="cancelNote">Cancel</button></div>
+</form>
+<p class="saved" id="saved" role="status" hidden><span id="savedText"></span> <button type="button" class="plain" id="undo">Undo</button></p>
+<div class="row"><button type="button" class="plain" id="skip">Skip this one for now</button></div>
+</section>
+</div></main>
+
+<footer class="band"><div class="wrap">
+<section id="todayBand" hidden><h2>Checked today</h2><ol class="done" id="doneList"></ol></section>
+<p class="store" id="store">Connecting to your saved answers…</p>
+<div class="row" id="copyRow" hidden><button type="button" id="copyAll">Copy my answers</button></div>
+<textarea id="copyBox" rows="4" readonly hidden aria-label="Your answers"></textarea>
+</div></footer>
+
+<script>
+{
+const $ = (id) => document.getElementById(id);
+const GOAL = 30;
+const KEY = 'best-before-answers';
+const WORD = { right: 'Right', wrong: 'Wrong', unsure: "Can't tell" };
+const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const now = new Date();
+const today = now.getFullYear() + '-' + String(now.getMonth() + 1).padStart(2, '0') + '-' + String(now.getDate()).padStart(2, '0');
+const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+
+let facts = null;
+let answers = new Map();
+let queue = [];
+let current = null;
+let revisit = false;
+let stamping = false;
+let pending = null;
+let last = null;
+let db = null;
+let mode = 'start';
+let slow = false;
+const skipped = new Set();
+
+const isDone = (f) => { const a = answers.get(f.doc); return !!a && a.fp === f.fp; };
+function readLocal() { try { return JSON.parse(localStorage.getItem(KEY) || '{}') || {}; } catch (e) { return {}; } }
+function writeLocal() { try { localStorage.setItem(KEY, JSON.stringify(Object.fromEntries(answers))); } catch (e) { /* private mode */ } }
+
+function note() {
+  const text = {
+    start: 'Connecting to your saved answers…',
+    db: 'Your answers save to this page, and Claude reads them from there.',
+    slow: 'Can’t reach your saved answers yet. You can carry on: answers save once it connects.',
+    local: 'This page can’t save answers online here, so they’re kept in this browser. When you’ve finished, press Copy my answers and paste them to Claude.',
+  };
+  $('store').textContent = text[mode === 'db' && slow ? 'slow' : mode];
+  $('copyRow').hidden = mode !== 'local';
+}
+
+function rebuild() {
+  if (!facts) return;
+  const open = facts.filter((f) => !isDone(f));
+  queue = open.filter((f) => !skipped.has(f.doc)).concat(open.filter((f) => skipped.has(f.doc)));
+}
+
+function counts() {
+  const n = [...answers.values()].filter((a) => a && a.day === today).length;
+  $('todayN').textContent = n >= GOAL ? 'Today: ' + n + '. That’s plenty, thank you!' : 'Today: ' + n + ' of ' + GOAL;
+  if (facts) $('allN').textContent = facts.filter(isDone).length + ' of ' + facts.length + ' facts checked';
+}
+
+function list() {
+  if (!facts) return;
+  const items = facts.filter((f) => { const a = answers.get(f.doc); return a && a.day === today && a.fp === f.fp; });
+  $('todayBand').hidden = !items.length;
+  $('doneList').innerHTML = items.map((f) => {
+    const a = answers.get(f.doc);
+    return '<li><button type="button" data-doc="' + esc(f.doc) + '"><span>' + esc(f.maker + ': ' + f.title) + '</span>' +
+      '<b class="' + esc(a.answer) + '">' + esc(WORD[a.answer] || a.answer) + '</b></button></li>';
+  }).join('');
+}
+
+function stamp(kind, quiet) {
+  const s = $('stamp');
+  s.className = 'stamp ' + kind + (quiet ? '' : ' land');
+  s.textContent = WORD[kind] || '';
+  s.hidden = false;
+}
+
+function show(f, again) {
+  current = f || null;
+  revisit = !!again;
+  pending = null;
+  $('stamp').hidden = true;
+  $('noteForm').hidden = true;
+  ['sources', 'answer', 'meaning'].forEach((id) => { $(id).hidden = !f; });
+  $('skip').hidden = !f || revisit || queue.length < 2;
+  if (!f) {
+    $('maker').textContent = 'Best Before';
+    $('makes').textContent = '';
+    $('caption').textContent = 'All done';
+    $('print').textContent = 'ALL CHECKED';
+    $('lines').innerHTML = '<div><dt>Next</dt><dd>Every fact is checked. Claude adds new ones as they come in.</dd></div>';
+    $('lot').textContent = '';
+    $('left').textContent = '';
+    $('checkTitle').textContent = 'Nothing left to check';
+    return;
+  }
+  $('checkTitle').textContent = 'Check it on the maker’s page';
+  $('maker').textContent = f.maker;
+  $('makes').textContent = f.makes;
+  $('caption').textContent = f.caption;
+  $('print').textContent = f.print;
+  $('lines').innerHTML = f.lines.map(([k, v]) => '<div><dt>' + esc(k) + '</dt><dd>' + esc(v) + '</dd></div>').join('');
+  $('lot').textContent = 'LOT ' + f.fp;
+  $('left').textContent = queue.length + ' LEFT';
+  $('sources').innerHTML = f.sources.map((s) =>
+    '<div class="src"><h3>' + esc(s.title) + '</h3>' +
+    (/^https:\/\//.test(s.url) ? '<a class="btn open" href="' + esc(s.url) + '" target="_blank" rel="noopener noreferrer">Open the page</a>' : '') +
+    s.look.map((l) => '<div class="look"><p><small>' + (l.kind === 'quote' ? 'It should say' : 'Also find these words') + '</small>' +
+      '<mark>' + esc(l.text) + '</mark></p><button type="button" class="copy" data-copy="' + esc(l.search) + '">Copy words</button></div>').join('') +
+    '</div>').join('');
+  const a = answers.get(f.doc);
+  if (revisit && a) stamp(a.answer, true);
+}
+
+function refresh() {
+  rebuild(); counts(); list();
+  if (!facts || stamping) return;
+  if (!current || (isDone(current) && !revisit)) show(queue[0] || null);
+  else $('left').textContent = queue.length + ' LEFT';
+}
+
+function goLocal() {
+  if (mode === 'local') return;
+  mode = 'local';
+  Object.entries(readLocal()).forEach(([k, v]) => { if (!answers.has(k)) answers.set(k, v); });
+  writeLocal();
+  note();
+  refresh();
+}
+
+async function save(id, a) {
+  if (mode === 'db') {
+    for (let i = 0; i < 2; i++) {
+      try { await db.collection('answers').doc(id).set(a); return true; }
+      catch (e) {
+        if (!e || e.code !== 'unavailable' || i) break;
+        await new Promise((r) => setTimeout(r, 400 + Math.random() * 600));
+      }
+    }
+    goLocal();
+  }
+  writeLocal();
+  return false;
+}
+
+function answer(kind, text) {
+  const f = current;
+  if (!f || stamping) return;
+  $('noteForm').hidden = true;
+  const prev = answers.get(f.doc) || null;
+  const a = { key: f.key, fp: f.fp, answer: kind, note: text || '', day: today, at: new Date().toISOString() };
+  answers.set(f.doc, a);
+  last = { f, prev };
+  stamping = true;
+  stamp(kind);
+  counts();
+  $('saved').hidden = true;
+  save(f.doc, a).then((ok) => {
+    $('savedText').textContent = (ok ? 'Saved “' : 'Kept in this browser: “') + WORD[kind] + '” for ' + f.maker + ', ' + f.title + '.';
+    $('saved').hidden = false;
+  });
+  setTimeout(() => { stamping = false; rebuild(); counts(); list(); show(queue[0] || null); }, reduce ? 150 : 700);
+}
+
+function ask(kind) {
+  if (!current || stamping) return;
+  pending = kind;
+  $('noteLabel').textContent = kind === 'wrong'
+    ? 'What doesn’t match? You can leave this empty.'
+    : 'What happened? For example: the page is gone. You can leave this empty.';
+  $('saveNote').textContent = 'Save as ' + WORD[kind];
+  $('note').value = '';
+  $('noteForm').hidden = false;
+  $('note').focus();
+}
+
+$('bRight').addEventListener('click', () => answer('right', ''));
+$('bWrong').addEventListener('click', () => ask('wrong'));
+$('bUnsure').addEventListener('click', () => ask('unsure'));
+$('noteForm').addEventListener('submit', (e) => { e.preventDefault(); if (pending) answer(pending, $('note').value.trim()); });
+$('cancelNote').addEventListener('click', () => { pending = null; $('noteForm').hidden = true; });
+
+$('skip').addEventListener('click', () => {
+  if (!current || stamping) return;
+  skipped.add(current.doc);
+  rebuild();
+  show(queue.find((f) => f !== current) || current);
+});
+
+$('undo').addEventListener('click', async () => {
+  if (!last || stamping) return;
+  const { f, prev } = last;
+  last = null;
+  $('saved').hidden = true;
+  if (prev) answers.set(f.doc, prev); else answers.delete(f.doc);
+  if (mode === 'db') {
+    try { const ref = db.collection('answers').doc(f.doc); if (prev) await ref.set(prev); else await ref.delete(); }
+    catch (e) { goLocal(); }
+  }
+  if (mode === 'local') writeLocal();
+  rebuild(); counts(); list(); show(f);
+});
+
+$('sources').addEventListener('click', async (e) => {
+  const b = e.target.closest('button.copy');
+  if (!b) return;
+  try {
+    await navigator.clipboard.writeText(b.dataset.copy);
+    b.textContent = 'Copied';
+  } catch (err) {
+    const m = b.parentElement.querySelector('mark');
+    const r = document.createRange();
+    r.selectNodeContents(m);
+    const sel = getSelection();
+    sel.removeAllRanges();
+    sel.addRange(r);
+    b.textContent = 'Now press Ctrl+C';
+  }
+  setTimeout(() => { b.textContent = 'Copy words'; }, 2000);
+});
+
+$('doneList').addEventListener('click', (e) => {
+  const b = e.target.closest('button[data-doc]');
+  if (!b || stamping || !facts) return;
+  const f = facts.find((x) => x.doc === b.dataset.doc);
+  if (!f) return;
+  show(f, true);
+  $('sticker').scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'start' });
+});
+
+$('copyAll').addEventListener('click', async () => {
+  const text = JSON.stringify([...answers.entries()].map(([doc, a]) => Object.assign({ doc }, a)));
+  try {
+    await navigator.clipboard.writeText(text);
+    $('copyAll').textContent = 'Copied. Now paste it to Claude';
+  } catch (e) {
+    const box = $('copyBox');
+    box.hidden = false;
+    box.value = text;
+    box.select();
+    $('copyAll').textContent = 'Copy the text below';
+  }
+});
+
+fetch('facts.json', { cache: 'no-store' })
+  .then((r) => { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
+  .then((data) => { facts = Array.isArray(data) ? data : []; refresh(); })
+  .catch(() => {
+    $('allN').textContent = 'The facts didn’t load. Reload the page to try again.';
+    $('caption').textContent = 'Not loaded';
+    $('print').textContent = 'TRY AGAIN';
+    ['sources', 'answer', 'meaning', 'skip'].forEach((id) => { $(id).hidden = true; });
+  });
+
+(async () => {
+  let got = null;
+  try { got = window.claude && typeof window.claude.use === 'function' ? await window.claude.use('db') : null; }
+  catch (e) { got = null; }
+  if (!got) { goLocal(); return; }
+  db = got;
+  mode = 'db';
+  note();
+  const timer = setTimeout(() => { slow = true; note(); }, 10000);
+  db.collection('answers').onSnapshot((snap) => {
+    if (!snap.metadata.fromCache) { clearTimeout(timer); slow = false; note(); }
+    if (mode !== 'db') return;
+    answers = new Map(snap.docs.filter((x) => x.exists).map((x) => [x.id, Object.assign({}, x.data())]));
+    refresh();
+  }, () => { clearTimeout(timer); goLocal(); });
+})();
+}
+</script>
+</body>
+</html>

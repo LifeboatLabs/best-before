@@ -19,6 +19,12 @@ Game, Kill Switch, Keep Playing and Endgame.
     `how`). Future dates are announcements: `record` calls them `soon` and `promised`.
 - `tests/unit.test.js`: every fact against the rules, and the checker itself on one broken thing at a time.
   `.github/workflows/check.yml` runs it on every push and pull request.
+- `review/index.html`: the person's checking page, one fact at a time with Right, Wrong and Can't tell. Published as
+  their private page "Check the facts" (artifact 129693a8-ea40-4f88-bf66-5c7d9911720a) with `review/facts.json`, which
+  `node tools/review.js` writes (not kept in git). Answers are in the page's database, collection `answers`, one
+  document per fact (`<maker>--<fact>`: `answer`, `note`, `day`, `fp`); read them with db_query. Where the answer is
+  right and `fp` still matches (`fingerprint` in tools/review.js), set `reviewed` to its `day`; fix the wrong ones;
+  then run tools/review.js and republish facts.json alone (publish_files, patch mode).
 
 ## Rules
 - No build step, no dependencies, plain JavaScript. Nothing connects anywhere: the label will carry the whole list

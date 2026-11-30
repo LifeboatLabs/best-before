@@ -202,6 +202,48 @@ test('the code never connects to anything', () => {
   });
 });
 
+// ------------------------------------------------------------------ the checking page (tools/review.js)
+
+const review = require('../tools/review.js');
+
+test('the checking page gets every fact not yet reviewed, each with its own answer slot', () => {
+  const makers = review.loadMakers();
+  const facts = review.allFacts(makers, '2026-11-30');
+  const open = makers.reduce((n, m) => n + (m.promise && !m.promise.reviewed ? 1 : 0) +
+    (m.events || []).filter((e) => !e.reviewed).length, 0);
+  assert.strictEqual(facts.length, open);
+  assert.strictEqual(new Set(facts.map((f) => f.doc)).size, facts.length);
+  facts.forEach((f) => {
+    assert.ok(/^[a-z0-9-]+$/.test(f.doc), f.doc + ' must work as a database name');
+    f.sources.forEach((s) => s.look.forEach((l) => {
+      assert.ok(l.text.includes(l.search), f.key + ': "' + l.search + '" must be words from "' + l.text + '"');
+      assert.ok(l.search.split(' ').length <= 6, f.key + ': copy a few words, not ' + l.search);
+    }));
+  });
+});
+
+test('an answer stands until the fact itself changes', () => {
+  const e = { id: 'x', kind: 'off', what: 'Thing', date: '2026-01-31', stops: 'all',
+    sources: [{ url: 'https://acme.example/a', title: 'Acme: A', quote: 'It stops.', checked: '2026-11-30' }] };
+  const fp = review.fingerprint(e);
+  const reread = JSON.parse(JSON.stringify(e));
+  reread.sources[0].checked = '2026-12-04';
+  reread.reviewed = '2026-12-05';
+  assert.strictEqual(review.fingerprint(reread), fp, 're-reading the page or reviewing keeps the answer');
+  const moved = JSON.parse(JSON.stringify(e));
+  moved.date = '2027-01-01';
+  assert.notStrictEqual(review.fingerprint(moved), fp, 'a new date asks again');
+});
+
+test('Copy words gives a few words a browser can find, and dates print like a label', () => {
+  assert.strictEqual(review.searchWords('Battleborn\'s servers were shut down on January 31, 2021.'), 'servers were shut down on January');
+  assert.strictEqual(review.searchWords('On June 30 … you will be unable to download or play Minecraft Earth anymore'),
+    'you will be unable to download');
+  assert.strictEqual(review.searchWords('8/30/2019'), '8/30/2019');
+  assert.strictEqual(review.printDate('2021-01-31'), '31 JAN 2021');
+  assert.strictEqual(review.printDate('2027-05'), 'MAY 2027');
+});
+
 // ------------------------------------------------------------------ run
 
 let failed = 0;
