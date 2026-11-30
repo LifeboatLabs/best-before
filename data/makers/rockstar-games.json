@@ -1,0 +1,33 @@
+{
+  "id": "rockstar-games",
+  "name": "Rockstar Games",
+  "makes": ["games"],
+  "names": ["Rockstar Games", "Rockstar"],
+  "sites": ["rockstargames.com"],
+  "events": [
+    {
+      "id": "gta-online-ps3-xbox-360",
+      "kind": "off",
+      "what": "Grand Theft Auto V on PlayStation 3 and Xbox 360",
+      "date": "2021-12-16",
+      "stops": "part",
+      "lost": "GTA Online, and stat tracking on Rockstar's website.",
+      "left": "Story Mode is not affected.",
+      "sources": [
+        {
+          "url": "https://www.rockstargames.com/newswire/article/51989315o2aa3a/gta-online-for-playstation-3-and-xbox-360-will-shut-down-on-december-1",
+          "title": "Rockstar Games: GTA Online for PlayStation 3 and Xbox 360 will shut down on December 16, 2021",
+          "quote": "GTA Online for PlayStation 3 and Xbox 360 Will Shut Down on December 16, 2021",
+          "checked": "2026-11-30"
+        },
+        {
+          "url": "https://support.rockstargames.com/articles/7dADpZ41gSg4Ma8LHO6dF3/end-of-online-services-for-playstation-3-and-xbox-360-versions-of-grand-theft-auto-v-max-payne-3-and-l-a-noire-faq",
+          "title": "Rockstar Games Support: End of online services for PlayStation 3 and Xbox 360 versions FAQ",
+          "quote": "GTAV Story Mode for PlayStation 3 and Xbox 360 not impacted.",
+          "find": "stat tracking via Rockstar Games no longer available",
+          "checked": "2026-11-30"
+        }
+      ]
+    }
+  ]
+}

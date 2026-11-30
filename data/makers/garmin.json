@@ -1,0 +1,21 @@
+{
+  "id": "garmin",
+  "name": "Garmin",
+  "makes": ["gadgets"],
+  "names": ["Garmin"],
+  "sites": ["garmin.com"],
+  "promise": {
+    "says": "Garmin says that, in general, it fixes confirmed security problems in its consumer products for at least two years from when each product is first offered for sale.",
+    "years": 2,
+    "from": "launch",
+    "sources": [
+      {
+        "url": "https://www.garmin.com/en-US/legal/security/",
+        "title": "Garmin: Security information",
+        "quote": "a minimum of 2 years from when the product is first offered for sale",
+        "checked": "2026-11-30"
+      }
+    ]
+  },
+  "events": []
+}

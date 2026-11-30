@@ -1,0 +1,22 @@
+{
+  "id": "roku",
+  "name": "Roku",
+  "makes": ["gadgets"],
+  "names": ["Roku"],
+  "sites": ["roku.com"],
+  "promise": {
+    "says": "Roku says its streaming players and streambars get critical security updates for at least four years after the model stops being made, with a date for each model.",
+    "years": 4,
+    "from": "last-made",
+    "sources": [
+      {
+        "url": "https://www.roku.com/en-gb/about/security",
+        "title": "Roku: Product security",
+        "quote": "for at least four (4) years after the model manufacturing ends",
+        "find": "Software Security Updates until at least",
+        "checked": "2026-11-30"
+      }
+    ]
+  },
+  "events": []
+}

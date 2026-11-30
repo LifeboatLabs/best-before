@@ -1,0 +1,27 @@
+{
+  "id": "valve",
+  "name": "Valve",
+  "makes": ["games", "gadgets"],
+  "names": ["Valve", "Valve Corporation"],
+  "sites": ["steampowered.com", "valvesoftware.com"],
+  "events": [
+    {
+      "id": "steam-windows-7-8",
+      "kind": "off",
+      "what": "Steam on Windows 7, 8 and 8.1",
+      "date": "2024-01-01",
+      "stops": "part",
+      "lost": "Updates of any kind, including security updates.",
+      "left": "Valve expected Steam and games to keep running there for some time without updates.",
+      "sources": [
+        {
+          "url": "https://help.steampowered.com/en/faqs/view/4784-4F2B-1321-800A",
+          "title": "Steam Support: Windows 7 and Windows 8 support",
+          "quote": "Steam stopped supporting the Windows 7, Windows 8 and Windows 8.1 operating systems",
+          "find": "continue running for some time",
+          "checked": "2026-11-30"
+        }
+      ]
+    }
+  ]
+}

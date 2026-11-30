@@ -1,0 +1,22 @@
+{
+  "id": "withings",
+  "name": "Withings",
+  "makes": ["gadgets"],
+  "names": ["Withings"],
+  "sites": ["withings.com"],
+  "promise": {
+    "says": "Withings says customer service support for a product ends five years after its last unit is put on the market, and that it will warn users on withings.com at least six months before.",
+    "years": 5,
+    "from": "last-sold",
+    "sources": [
+      {
+        "url": "https://www.withings.com/eu/en/legal/end-of-support-policy",
+        "title": "Withings: Support management policy for end-of-support",
+        "quote": "The End-of-Support Date is five (5) years after the End-of-Sale Date.",
+        "find": "at least six (6) months prior",
+        "checked": "2026-11-30"
+      }
+    ]
+  },
+  "events": []
+}

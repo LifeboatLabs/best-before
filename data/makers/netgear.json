@@ -1,0 +1,30 @@
+{
+  "id": "netgear",
+  "name": "NETGEAR",
+  "makes": ["gadgets"],
+  "names": ["NETGEAR"],
+  "sites": ["netgear.com"],
+  "lists": [
+    {
+      "url": "https://www.netgear.com/about/eos/",
+      "title": "NETGEAR: End of Service",
+      "find": "End of Service Products",
+      "checked": "2026-11-30"
+    }
+  ],
+  "promise": {
+    "says": "NETGEAR says a product that hasn't reached its last sale date still has at least three years of functional and security updates left, and that after End of Service it gets no more firmware updates.",
+    "years": 3,
+    "from": "last-sold",
+    "sources": [
+      {
+        "url": "https://www.netgear.com/about/eos/",
+        "title": "NETGEAR: End of Service",
+        "quote": "has at least three years remaining for functional and cyber security updates",
+        "find": "no longer receive firmware updates",
+        "checked": "2026-11-30"
+      }
+    ]
+  },
+  "events": []
+}

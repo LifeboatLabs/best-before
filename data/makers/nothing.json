@@ -1,0 +1,22 @@
+{
+  "id": "nothing",
+  "name": "Nothing",
+  "makes": ["gadgets"],
+  "names": ["Nothing", "CMF by Nothing"],
+  "sites": ["nothing.tech"],
+  "promise": {
+    "says": "Nothing says the Phone (3a) Series gets three Android updates and six years of security updates, counted from when it first went on sale.",
+    "years": 6,
+    "from": "launch",
+    "sources": [
+      {
+        "url": "https://checkout-eu.nothing.tech/pages/phone-3a",
+        "title": "Nothing: Phone (3a)",
+        "quote": "updates for six years, starting from when the device first became available",
+        "find": "three Android updates",
+        "checked": "2026-11-30"
+      }
+    ]
+  },
+  "events": []
+}

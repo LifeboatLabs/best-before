@@ -1,0 +1,22 @@
+{
+  "id": "logitech",
+  "name": "Logitech",
+  "makes": ["gadgets"],
+  "names": ["Logitech", "Logitech G", "Logi"],
+  "sites": ["logitech.com", "logi.com"],
+  "promise": {
+    "says": "Logitech says it gives its products security updates for at least two years after the last day they are on sale on logitech.com.",
+    "years": 2,
+    "from": "last-sold",
+    "sources": [
+      {
+        "url": "https://www.logitech.com/en-gb/legal/uk-psti-act-2022",
+        "title": "Logitech: UK PSTI Act 2022 information",
+        "quote": "minimum period of two years after the last date the product is available",
+        "find": "available for sale through logitech.com",
+        "checked": "2026-11-30"
+      }
+    ]
+  },
+  "events": []
+}

@@ -1,0 +1,22 @@
+{
+  "id": "lg",
+  "name": "LG",
+  "makes": ["gadgets"],
+  "names": ["LG", "LG Electronics"],
+  "sites": ["lg.com"],
+  "promise": {
+    "says": "LG TVs in its webOS Re:New Program get four webOS upgrades over five years, counted from the model's global launch.",
+    "years": 5,
+    "from": "launch",
+    "sources": [
+      {
+        "url": "https://www.lg.com/hk_en/webos-smart-tv/webos/",
+        "title": "LG: webOS Re:New Program",
+        "quote": "customers can enjoy four upgrades over five years",
+        "find": "global launch of a new product",
+        "checked": "2026-11-30"
+      }
+    ]
+  },
+  "events": []
+}

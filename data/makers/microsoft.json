@@ -1,0 +1,34 @@
+{
+  "id": "microsoft",
+  "name": "Microsoft",
+  "makes": ["gadgets"],
+  "names": ["Microsoft", "Microsoft Surface"],
+  "sites": ["microsoft.com"],
+  "events": [
+    {
+      "id": "microsoft-band",
+      "kind": "off",
+      "what": "The Microsoft Health Dashboard and the Microsoft Band apps",
+      "date": "2019-05-31",
+      "stops": "part",
+      "left": "Bands keep working without their web-connected features, but a Band that is reset can't be set up again.",
+      "refund": "Microsoft offered refunds ($79.99 for Band 1, $175 for Band 2) to eligible owners who asked by 30 August 2019.",
+      "sources": [
+        {
+          "url": "https://support.microsoft.com/en-us/topic/end-of-support-for-the-microsoft-health-dashboard-applications-and-services-faq-ae78b810-5acb-6f00-bf5f-e0935aca84af",
+          "title": "Microsoft: End of support for the Microsoft Health Dashboard, FAQ",
+          "quote": "On 5/31/2019, the Microsoft Health Dashboard site will be shut down",
+          "find": "8/30/2019",
+          "checked": "2026-11-30"
+        },
+        {
+          "url": "https://support.microsoft.com/en-gb/topic/what-can-i-still-do-with-my-microsoft-band-a2a59355-5be0-3441-9fff-4dc27bcbafb5",
+          "title": "Microsoft: What can I still do with my Microsoft Band?",
+          "quote": "describes functionality that Band users still have with their device",
+          "find": "impossible to set up the device again",
+          "checked": "2026-11-30"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "id": "sling-media",
+  "name": "Sling Media",
+  "makes": ["gadgets"],
+  "names": ["Sling Media", "Slingbox"],
+  "sites": ["slingbox.com"],
+  "events": [
+    {
+      "id": "slingbox",
+      "kind": "off",
+      "what": "Slingbox",
+      "for": "The Slingbox models on Sling Media's list",
+      "date": "2022-11-09",
+      "stops": "all",
+      "sources": [
+        {
+          "url": "https://www.slingbox.com/discontinued",
+          "title": "Slingbox: Discontinued",
+          "quote": "we took the Slingbox servers permanently offline November 9, 2022",
+          "checked": "2026-11-30"
+        },
+        {
+          "url": "https://www.slingbox.com/Legal/TermsOfUse.aspx",
+          "title": "Slingbox: Terms of use",
+          "quote": "As of November 9, 2022, SlingBox has been decommissioned.",
+          "checked": "2026-11-30"
+        }
+      ]
+    }
+  ]
+}

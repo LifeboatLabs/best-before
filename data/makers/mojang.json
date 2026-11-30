@@ -1,0 +1,25 @@
+{
+  "id": "mojang",
+  "name": "Mojang Studios",
+  "makes": ["games"],
+  "names": ["Mojang Studios", "Mojang"],
+  "sites": ["minecraft.net", "mojang.com"],
+  "events": [
+    {
+      "id": "minecraft-earth",
+      "kind": "off",
+      "what": "Minecraft Earth",
+      "date": "2021-06-30",
+      "stops": "all",
+      "sources": [
+        {
+          "url": "https://www.minecraft.net/en-us/article/minecraft-earth-coming-end",
+          "title": "Minecraft: Minecraft Earth is coming to an end",
+          "quote": "On June 30 … you will be unable to download or play Minecraft Earth anymore",
+          "find": "end support for Minecraft Earth in June 2021",
+          "checked": "2026-11-30"
+        }
+      ]
+    }
+  ]
+}

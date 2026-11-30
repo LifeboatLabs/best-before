@@ -1,0 +1,41 @@
+{
+  "id": "bethesda",
+  "name": "Bethesda",
+  "makes": ["games"],
+  "names": ["Bethesda Softworks", "Bethesda"],
+  "sites": ["bethesda.net", "elderscrolls.com"],
+  "events": [
+    {
+      "id": "bethesda-net-launcher",
+      "kind": "off",
+      "what": "Playing games in the Bethesda.net Launcher",
+      "date": "2022-05-11",
+      "stops": "part",
+      "left": "Games bought there could be moved to Steam.",
+      "sources": [
+        {
+          "url": "https://bethesda.net/en-US/news/sunsetting-the-bethesda-net-launcher-and-migrating-to-steam",
+          "title": "Bethesda: Sunsetting the Bethesda.net Launcher and migrating to Steam",
+          "quote": "you can still transfer them to your Steam account",
+          "find": "Starting on May 11",
+          "checked": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "id": "elder-scrolls-legends",
+      "kind": "off",
+      "what": "The Elder Scrolls: Legends",
+      "date": "2025-01-30",
+      "stops": "all",
+      "sources": [
+        {
+          "url": "https://help.bethesda.net/app/answers/detail/a_id/67589/~/update-on-the-elder-scrolls:-legends---january-2025",
+          "title": "Bethesda Support: Update on The Elder Scrolls: Legends",
+          "quote": "The Elder Scrolls: Legends servers were permanently shut down as of January 30, 2025.",
+          "checked": "2026-11-30"
+        }
+      ]
+    }
+  ]
+}

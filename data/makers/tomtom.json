@@ -1,0 +1,51 @@
+{
+  "id": "tomtom",
+  "name": "TomTom",
+  "makes": ["gadgets"],
+  "names": ["TomTom"],
+  "sites": ["tomtom.com"],
+  "lists": [
+    {
+      "url": "https://www.tomtom.com/en_ie/navigation/obsolete-products/",
+      "title": "TomTom: End of life",
+      "find": "List of affected devices",
+      "checked": "2026-11-30"
+    }
+  ],
+  "events": [
+    {
+      "id": "tomtom-vio",
+      "kind": "off",
+      "what": "TomTom VIO",
+      "date": "2022-01-31",
+      "stops": "part",
+      "lost": "Support, and the VIO app in the App Store and Google Play.",
+      "left": "The VIO and its app might keep working for a while, depending on the phone.",
+      "sources": [
+        {
+          "url": "https://help.tomtom.com/hc/en-gb/articles/360017783479-TomTom-VIO-discontinuation",
+          "title": "TomTom: TomTom VIO discontinuation",
+          "quote": "removed from the App Store and Google Play by the 31st of January 2022",
+          "find": "VIO device and app might continue to function",
+          "checked": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "id": "mapshare-updates",
+      "kind": "off",
+      "what": "MapShare updates on TomTom devices",
+      "date": "2022-02-16",
+      "stops": "all",
+      "sources": [
+        {
+          "url": "https://help.tomtom.com/hc/en-us/articles/4420036915090-Support-to-MapShare-updates-is-discontinued",
+          "title": "TomTom: Support to MapShare updates is discontinued",
+          "quote": "discontinue the support to MapShare updates on our devices",
+          "find": "of February 2022",
+          "checked": "2026-11-30"
+        }
+      ]
+    }
+  ]
+}

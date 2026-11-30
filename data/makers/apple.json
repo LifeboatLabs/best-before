@@ -1,0 +1,33 @@
+{
+  "id": "apple",
+  "name": "Apple",
+  "makes": ["gadgets"],
+  "names": ["Apple"],
+  "sites": ["apple.com"],
+  "events": [
+    {
+      "id": "previous-apple-home",
+      "kind": "off",
+      "what": "The previous version of Apple Home",
+      "date": "2026-02-10",
+      "stops": "part",
+      "lost": "Devices on software older than iOS 16.2, iPadOS 16.2, macOS 13.1, tvOS 16.2 or watchOS 9.2 lose access to an updated home.",
+      "left": "Homes can be moved to the latest version of Apple Home, and Apple may move them automatically.",
+      "sources": [
+        {
+          "url": "https://support.apple.com/en-us/102287",
+          "title": "Apple Support: Update Apple Home",
+          "quote": "Support for the previous version of Apple Home ended on February 10, 2026.",
+          "find": "may be automatically upgraded",
+          "checked": "2026-11-30"
+        },
+        {
+          "url": "https://support.apple.com/en-sg/102287",
+          "title": "Apple Support (Singapore): Update Apple Home",
+          "quote": "will lose access to the updated home until you update the device",
+          "checked": "2026-11-30"
+        }
+      ]
+    }
+  ]
+}

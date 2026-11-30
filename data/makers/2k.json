@@ -25,6 +25,21 @@
   },
   "events": [
     {
+      "id": "battleborn",
+      "kind": "off",
+      "what": "Battleborn's servers",
+      "date": "2021-01-31",
+      "stops": "all",
+      "sources": [
+        {
+          "url": "https://2k.com/games/battleborn/",
+          "title": "2K: Battleborn",
+          "quote": "Battleborn's servers were shut down on January 31, 2021.",
+          "checked": "2026-11-30"
+        }
+      ]
+    },
+    {
       "id": "nba-2k24-online",
       "kind": "off",
       "what": "Online features of NBA 2K24",

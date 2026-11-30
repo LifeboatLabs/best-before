@@ -1,0 +1,32 @@
+{
+  "id": "suunto",
+  "name": "Suunto",
+  "makes": ["gadgets"],
+  "names": ["Suunto"],
+  "sites": ["suunto.com"],
+  "events": [
+    {
+      "id": "movescount",
+      "kind": "off",
+      "what": "Movescount",
+      "date": "2022-01-10",
+      "until": true,
+      "stops": "all",
+      "sources": [
+        {
+          "url": "https://www.suunto.com/Content-pages/digital-service-transition/",
+          "title": "Suunto: Digital service transition",
+          "quote": "Once it has closed, you will not be able to use Movescount",
+          "find": "Date: November 30, 2021",
+          "checked": "2026-11-30"
+        },
+        {
+          "url": "https://www.suunto.com/Content-pages/suuntos-digital-services/",
+          "title": "Suunto: Suunto's digital services",
+          "quote": "After January 10th, Movescount will be closed.",
+          "checked": "2026-11-30"
+        }
+      ]
+    }
+  ]
+}

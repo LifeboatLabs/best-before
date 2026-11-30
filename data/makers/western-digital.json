@@ -1,0 +1,51 @@
+{
+  "id": "western-digital",
+  "name": "Western Digital",
+  "makes": ["gadgets"],
+  "names": ["Western Digital", "WD"],
+  "sites": ["westerndigital.com", "wd.com"],
+  "events": [
+    {
+      "id": "my-cloud-os-3",
+      "kind": "off",
+      "what": "My Cloud OS 3 on devices that can move to My Cloud OS 5",
+      "date": "2022-01-15",
+      "stops": "part",
+      "lost": "Remote access, security updates and technical support, unless the device is moved to My Cloud OS 5.",
+      "left": "A device that isn't moved can still be used on the home network.",
+      "sources": [
+        {
+          "url": "https://www.westerndigital.com/support/software/my-cloud-os/os3/os3-eos",
+          "title": "Western Digital: My Cloud OS 3 end of service",
+          "quote": "January 15, 2022, remote access, security updates, and technical support are no longer provided",
+          "find": "you can only access it locally",
+          "checked": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "id": "my-cloud-os-3-legacy",
+      "kind": "off",
+      "what": "My Cloud OS 3 on devices that can't move to My Cloud OS 5",
+      "date": "2022-04-15",
+      "stops": "part",
+      "lost": "Remote access, security updates and technical support.",
+      "left": "The device can still be used on the home network.",
+      "sources": [
+        {
+          "url": "https://support-en.wd.com/app/answers/detailweb/a_id/32168/",
+          "title": "Western Digital: My Cloud OS 3 end of support and service",
+          "quote": "your device will no longer receive remote access, security updates, or technical support",
+          "find": "On April 15, 2022, support for prior generations",
+          "checked": "2026-11-30"
+        },
+        {
+          "url": "https://www.westerndigital.com/en-za/support/product-security/wdc-21015-important-security-updates-for-your-my-cloud-device",
+          "title": "Western Digital: Important security updates for your My Cloud device",
+          "quote": "you will lose remote access and will only be able to access it locally",
+          "checked": "2026-11-30"
+        }
+      ]
+    }
+  ]
+}

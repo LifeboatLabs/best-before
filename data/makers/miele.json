@@ -1,0 +1,19 @@
+{
+  "id": "miele",
+  "name": "Miele",
+  "makes": ["gadgets"],
+  "names": ["Miele"],
+  "sites": ["miele.com", "miele.co.uk"],
+  "promise": {
+    "says": "Miele's washing machine instructions give a defined support period of 10 years at the time the machine is first supplied.",
+    "sources": [
+      {
+        "url": "https://media.miele.com/downloads/88/23/01_C7F13838ED5F1FD09CA4F5DFACFA8823.pdf",
+        "title": "Miele: Operating instructions for washing machines",
+        "quote": "The defined support period at the time of first supply is 10 years",
+        "checked": "2026-11-30"
+      }
+    ]
+  },
+  "events": []
+}

@@ -1,0 +1,48 @@
+{
+  "id": "barnes-and-noble",
+  "name": "Barnes & Noble",
+  "makes": ["gadgets"],
+  "names": ["Barnes & Noble", "NOOK"],
+  "sites": ["barnesandnoble.com"],
+  "lists": [
+    {
+      "url": "https://help.barnesandnoble.com/hc/en-us/articles/20083480172571-NOOK-Device-Statuses",
+      "title": "Barnes & Noble: NOOK device statuses",
+      "find": "Support Status: Retired (June 2024)",
+      "checked": "2026-11-30"
+    }
+  ],
+  "events": [
+    {
+      "id": "older-nooks-2024",
+      "kind": "off",
+      "what": "Services for seven older NOOK devices",
+      "for": "NOOK Simple Touch, NOOK Simple Touch with GlowLight, NOOK GlowLight, NOOK Color, NOOK Tablet, NOOK HD and NOOK HD+",
+      "date": "2024-06",
+      "stops": "part",
+      "lost": "On the NOOK Color and NOOK Tablet: buying new content, registering with a bn.com account and signing in with a NOOK account.",
+      "left": "Barnes & Noble says purchased NOOK content is never lost, and the NOOK Color and NOOK Tablet can still read books downloaded before 24 June 2024.",
+      "sources": [
+        {
+          "url": "https://help.barnesandnoble.com/hc/en-us/articles/19894497906715-Retired-NOOK-Devices",
+          "title": "Barnes & Noble: Retired NOOK devices",
+          "quote": "as of June 2024, we discontinued services to the below devices",
+          "checked": "2026-11-30"
+        },
+        {
+          "url": "https://help.barnesandnoble.com/hc/en-us/articles/53650884868379-NOOK-Color-Tablet-Remaining-Functionality",
+          "title": "Barnes & Noble: NOOK Color and NOOK Tablet, remaining functionality",
+          "quote": "On June 24, 2024, support for the NOOK Color and NOOK Tablet",
+          "find": "read any content downloaded to the device",
+          "checked": "2026-11-30"
+        },
+        {
+          "url": "https://help.barnesandnoble.com/hc/en-us/sections/26336578607131-Retired-NOOK-Devices",
+          "title": "Barnes & Noble: Retired NOOK devices (help section)",
+          "quote": "Rest assured that purchased NOOK content is never lost.",
+          "checked": "2026-11-30"
+        }
+      ]
+    }
+  ]
+}

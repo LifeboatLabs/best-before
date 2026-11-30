@@ -37,7 +37,7 @@ Game, Kill Switch, Keep Playing and Endgame.
   those pages when you can and update `checked`.
 
 ## Plan (agreed 30 November 2026)
-1. Week of 30 Nov: fact format, checker, first 50 makers (32 done on day one).
+1. Week of 30 Nov: fact format, checker, first 50 makers (54 done on day one).
 2. 7 Dec: 300 games (publishers' pages, Kill Switch scans). The person starts checking labels on a review page with
    Right and Wrong buttons, about 30 a day.
 3. 14 Dec: 300 gadgets (dated promises, ones already switched off, ones that work without the maker's servers).
@@ -54,10 +54,16 @@ Game, Kill Switch, Keep Playing and Endgame.
 - New World goes offline 31 January 2027. SmartThings' Home Assistant cutoff is 15 December 2026.
 - Neato: Vorwerk is phasing out the cloud from October 2025; no exact end date found yet.
 
-## Makers still to add (no maker's own page found yet)
-- Epic Games (Rumbleverse), Wyze (Cam v1: only forum copies of the email), Logitech (Harmony), Humane (check what
-  the Ai Pin still did offline), Fitbit and Nest Secure (under Google; Nest Secure's page gives no date), Nexon's
-  Warhaven (only a Korean notice found), Amazon's Astro for Business, Sega, NetEase.
+## Still to add (no maker's own page found yet)
+- Makers: Epic Games (Rumbleverse: only a Chinese FAQ; Paragon's old page now shows something else), Wyze (Cam v1: only
+  forum copies of the email), Humane (check what the Ai Pin still did offline), Nexon's Warhaven (only a Korean
+  notice), Niantic (Wizards Unite), Best Buy's Insignia Connect (only customer Q&A), Daybreak, NCSoft (WildStar),
+  Behaviour (Dead by Daylight Mobile), Wargaming, Hi-Rez, Sega, NetEase. Eufy, tado, Jabra, Fossil: no support
+  period found. Bosch: the manual's support-period text was cut off in search.
+- Events for makers we have: Logitech's Harmony Link and Harmony (no dated page), Google's Fitbit changes and Nest
+  Secure (its page gives no date), Amazon's Astro for Business, Square Enix's Marvel's Avengers delisting, NETGEAR's
+  R7000 (an advisory says End of Support, no date), Rockstar's L.A. Noire and Max Payne 3 on PS3 and Xbox 360
+  (the FAQ was cut off in search).
 
 ## Tests
 `node tests/unit.test.js` (no dependencies). Run before pushing.

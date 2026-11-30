@@ -1,0 +1,28 @@
+{
+  "id": "sony",
+  "name": "Sony",
+  "makes": ["gadgets"],
+  "names": ["Sony"],
+  "sites": ["sony.co.uk", "sony.com", "sony.net", "sony.eu"],
+  "lists": [
+    {
+      "url": "https://www.sony.co.uk/electronics/support/articles/00304000",
+      "title": "Sony: How long will my Sony product receive security updates?",
+      "find": "SUPPORT PERIOD ENDS",
+      "checked": "2026-11-30"
+    }
+  ],
+  "promise": {
+    "says": "Sony lists, model by model, the day each product's security updates end; for some models it says there are no security updates.",
+    "sources": [
+      {
+        "url": "https://www.sony.co.uk/electronics/support/articles/00304000",
+        "title": "Sony: How long will my Sony product receive security updates?",
+        "quote": "How long will my Sony product receive security updates?",
+        "find": "No security update",
+        "checked": "2026-11-30"
+      }
+    ]
+  },
+  "events": []
+}

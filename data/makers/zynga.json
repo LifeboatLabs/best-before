@@ -1,0 +1,24 @@
+{
+  "id": "zynga",
+  "name": "Zynga",
+  "makes": ["games"],
+  "names": ["Zynga"],
+  "sites": ["zynga.com", "starwarshunters.com"],
+  "events": [
+    {
+      "id": "star-wars-hunters",
+      "kind": "off",
+      "what": "Star Wars: Hunters",
+      "date": "2025-10-01",
+      "stops": "all",
+      "sources": [
+        {
+          "url": "https://starwarshunters.com/arena-news/3e377700457a4d79a1c5fe269ff04b7c-en-gb/",
+          "title": "Star Wars: Hunters: Important message",
+          "quote": "remain playable until October 1st, 2025, when the game’s online servers will be shut down",
+          "checked": "2026-11-30"
+        }
+      ]
+    }
+  ]
+}

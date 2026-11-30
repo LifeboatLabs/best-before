@@ -1,0 +1,53 @@
+{
+  "id": "fairphone",
+  "name": "Fairphone",
+  "makes": ["gadgets"],
+  "names": ["Fairphone"],
+  "sites": ["fairphone.com"],
+  "promise": {
+    "says": "Fairphone says The Fairphone (Gen. 6) gets six years of Android upgrades and seven years of software support in total, counted from launch.",
+    "years": 7,
+    "from": "launch",
+    "sources": [
+      {
+        "url": "https://support.fairphone.com/hc/en-us/articles/9979180437393-How-long-will-my-Fairphone-receive-software-and-security-updates",
+        "title": "Fairphone: How long will my Fairphone receive software and security updates?",
+        "quote": "six years of Android upgrades from launch … seven years of software support in total",
+        "checked": "2026-11-30"
+      }
+    ]
+  },
+  "events": [
+    {
+      "id": "fairphone-2-updates",
+      "kind": "off",
+      "what": "Software updates for the Fairphone 2",
+      "date": "2023-03",
+      "until": true,
+      "stops": "part",
+      "lost": "Software and security updates. Fairphone no longer recommends connecting the phone to the internet.",
+      "left": "Fairphone said some spare parts would stay available while supplies lasted, and suggests /e/OS or LineageOS, which may still bring newer security patches.",
+      "sources": [
+        {
+          "url": "https://www.fairphone.com/en/2023/01/09/an-update-on-fairphone-2/",
+          "title": "Fairphone: An update on Fairphone 2",
+          "quote": "After March 2023, we will no longer deliver software updates for the Fairphone 2.",
+          "checked": "2026-11-30"
+        },
+        {
+          "url": "https://support.fairphone.com/hc/en-us/articles/4608508653713-Fairphone-2-Frequently-Asked-Questions-FAQ",
+          "title": "Fairphone: Fairphone 2 FAQ",
+          "quote": "we do not recommend connecting the phone to the Internet",
+          "find": "We recommend checking out /e/OS or LineageOS",
+          "checked": "2026-11-30"
+        },
+        {
+          "url": "https://www.fairphone.com/wp-content/uploads/2023/03/Fairphone-gives-a-fond-farewell-to-Fairphone-2.pdf",
+          "title": "Fairphone: Fairphone gives a fond farewell to its 7-year-old Fairphone 2",
+          "quote": "certain spare parts for Fairphone 2 will still be available as long as supplies last",
+          "checked": "2026-11-30"
+        }
+      ]
+    }
+  ]
+}
