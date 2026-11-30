@@ -37,7 +37,7 @@ Game, Kill Switch, Keep Playing and Endgame.
   those pages when you can and update `checked`.
 
 ## Plan (agreed 30 November 2026)
-1. Week of 30 Nov: fact format, checker, first 50 makers (29 done on day one).
+1. Week of 30 Nov: fact format, checker, first 50 makers (32 done on day one).
 2. 7 Dec: 300 games (publishers' pages, Kill Switch scans). The person starts checking labels on a review page with
    Right and Wrong buttons, about 30 a day.
 3. 14 Dec: 300 gadgets (dated promises, ones already switched off, ones that work without the maker's servers).
@@ -56,7 +56,8 @@ Game, Kill Switch, Keep Playing and Endgame.
 
 ## Makers still to add (no maker's own page found yet)
 - Epic Games (Rumbleverse), Wyze (Cam v1: only forum copies of the email), Logitech (Harmony), Humane (check what
-  the Ai Pin still did offline), Samsung, Fitbit (under Google), Nexon, Sega, NetEase.
+  the Ai Pin still did offline), Fitbit and Nest Secure (under Google; Nest Secure's page gives no date), Nexon's
+  Warhaven (only a Korean notice found), Amazon's Astro for Business, Sega, NetEase.
 
 ## Tests
 `node tests/unit.test.js` (no dependencies). Run before pushing.

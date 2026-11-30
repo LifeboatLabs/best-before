@@ -43,6 +43,22 @@
       ]
     },
     {
+      "id": "dropcam",
+      "kind": "off",
+      "what": "Dropcam and Dropcam Pro",
+      "date": "2024-04-08",
+      "stops": "all",
+      "sources": [
+        {
+          "url": "https://support.google.com/googlehome/answer/9257288?hl=en-GB",
+          "title": "Google: Support for Dropcam and Dropcam Pro ended",
+          "quote": "stop support for Dropcam and Dropcam Pro starting on April 8, 2024",
+          "find": "record video",
+          "checked": "2026-11-30"
+        }
+      ]
+    },
+    {
       "id": "stadia",
       "kind": "off",
       "what": "Stadia",

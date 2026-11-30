@@ -1,0 +1,28 @@
+{
+  "id": "samsung",
+  "name": "Samsung",
+  "makes": ["gadgets"],
+  "names": ["Samsung", "Samsung Electronics"],
+  "sites": ["samsung.com"],
+  "promise": {
+    "says": "At least four years of security updates for Galaxy phones and tablets launched since 2019, counted from launch, and up to seven years from the Galaxy S24 series on.",
+    "years": 4,
+    "from": "launch",
+    "sources": [
+      {
+        "url": "https://news.samsung.com/global/samsung-takes-galaxy-security-to-the-next-level-by-extending-updates",
+        "title": "Samsung: Extending Galaxy security updates",
+        "quote": "minimum of four years after the initial phone release",
+        "checked": "2026-11-30"
+      },
+      {
+        "url": "https://news.samsung.com/us/samsung-knox-journals-how-galaxy-invisibly-keeps-you-safe-at-all-times/",
+        "title": "Samsung: The Knox Journals",
+        "quote": "up to seven years of security updates",
+        "find": "Galaxy S24",
+        "checked": "2026-11-30"
+      }
+    ]
+  },
+  "events": []
+}

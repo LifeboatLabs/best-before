@@ -1,0 +1,24 @@
+{
+  "id": "nexon",
+  "name": "Nexon",
+  "makes": ["games"],
+  "names": ["Nexon", "NEXON Games", "Nexon America"],
+  "sites": ["nexon.com"],
+  "events": [
+    {
+      "id": "v4-global",
+      "kind": "off",
+      "what": "V4 (global version)",
+      "date": "2024-03-20",
+      "stops": "all",
+      "sources": [
+        {
+          "url": "https://forum.nexon.com/V4GL/board_view?thread=2477474",
+          "title": "Nexon: V4 Global service termination developer's letter",
+          "quote": "Service Ends: March 20, 2024 (Wed)",
+          "checked": "2026-11-30"
+        }
+      ]
+    }
+  ]
+}
